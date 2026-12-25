@@ -1,0 +1,87 @@
+[
+  {
+    "id": "g3-001",
+    "level": "3",
+    "pos": "verb",
+    "kanji_grade_max": 1,
+    "question_en": "I will _____ a book from the library.",
+    "choices_en": ["borrow", "sell", "climb", "wash"],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      { "type": "text", "value": "わたしは としょかんから " },
+      { "type": "ruby", "base": "本", "rt": "ほん" },
+      { "type": "text", "value": "を かります。" }
+    ],
+    "explanation_segments": [
+      { "type": "text", "value": "borrow", "lang": "en" },
+      { "type": "text", "value": " は「かりる」という いみです。" },
+      { "type": "text", "value": "from", "lang": "en" },
+      { "type": "text", "value": " と いっしょに つかいます。" },
+      { "type": "ruby", "base": "学校", "rt": "がっこう" },
+      { "type": "text", "value": "の " },
+      { "type": "ruby", "base": "本", "rt": "ほん" },
+      { "type": "text", "value": "を かりるときも、" },
+      { "type": "text", "value": "borrow a book", "lang": "en" },
+      { "type": "text", "value": " と いいます。" }
+    ]
+  },
+  {
+    "id": "gp2-001",
+    "level": "pre2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "Our club had to _____ off the picnic because of heavy rain.",
+    "choices_en": ["put", "turn", "get", "take"],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      { "type": "ruby", "base": "大雨", "rt": "おおあめ" },
+      { "type": "text", "value": "のため、わたしたちの クラブは ピクニックを のばす ことに なりました。" }
+    ],
+    "explanation_segments": [
+      { "type": "text", "value": "put off", "lang": "en" },
+      { "type": "text", "value": " は「よていを " },
+      { "type": "ruby", "base": "後", "rt": "あと" },
+      { "type": "text", "value": "に のばす」という じゅくごです。" },
+      { "type": "ruby", "base": "強", "rt": "つよ" },
+      { "type": "text", "value": "い " },
+      { "type": "ruby", "base": "雨", "rt": "あめ" },
+      { "type": "text", "value": "で " },
+      { "type": "ruby", "base": "外", "rt": "そと" },
+      { "type": "text", "value": "に " },
+      { "type": "ruby", "base": "行", "rt": "い" },
+      { "type": "text", "value": "けない " },
+      { "type": "ruby", "base": "時", "rt": "とき" },
+      { "type": "text", "value": "などに つかいます。" }
+    ]
+  },
+  {
+    "id": "g2-001",
+    "level": "2",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "The city wants to _____ the amount of plastic waste.",
+    "choices_en": ["reduce", "create", "ignore", "repeat"],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      { "type": "text", "value": "その " },
+      { "type": "ruby", "base": "市", "rt": "し" },
+      { "type": "text", "value": "は、プラスチックの ごみの りょうを へらしたいと " },
+      { "type": "ruby", "base": "思", "rt": "おも" },
+      { "type": "text", "value": "って います。" }
+    ],
+    "explanation_segments": [
+      { "type": "text", "value": "reduce", "lang": "en" },
+      { "type": "text", "value": " は「りょうや " },
+      { "type": "ruby", "base": "数", "rt": "かず" },
+      { "type": "text", "value": "を " },
+      { "type": "ruby", "base": "少", "rt": "すく" },
+      { "type": "text", "value": "なくする」という いみです。ごみや お" },
+      { "type": "ruby", "base": "金", "rt": "かね" },
+      { "type": "text", "value": "を へらす " },
+      { "type": "ruby", "base": "時", "rt": "とき" },
+      { "type": "text", "value": "に つかいます。はんたいの いみは " },
+      { "type": "text", "value": "increase", "lang": "en" },
+      { "type": "text", "value": "（ふやす）です。" }
+    ]
+  }
+]

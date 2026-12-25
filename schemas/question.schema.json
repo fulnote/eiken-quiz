@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/eiken-quiz/schemas/question.schema.json",
+  "title": "Eiken Quiz Questions",
+  "description": "小1〜小2の漢字レベル・総ふりがな（ルビ）付き 英検（3級・準2級・2級）ミニクイズの問題データ定義",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "$ref": "#/$defs/question"
+  },
+  "$defs": {
+    "textSegment": {
+      "type": "object",
+      "description": "ルビなしのテキストセグメント（原則として漢字を含めない。英語表記には lang: \"en\" を付与できる）",
+      "required": ["type", "value"],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "text"
+        },
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lang": {
+          "type": "string",
+          "enum": ["ja", "en"]
+        }
+      }
+    },
+    "rubySegment": {
+      "type": "object",
+      "description": "総ふりがな（ルビ）付きセグメント",
+      "required": ["type", "base", "rt"],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "ruby"
+        },
+        "base": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rt": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": ".*\\S.*"
+        },
+        "lang": {
+          "type": "string",
+          "enum": ["ja", "en"]
+        }
+      }
+    },
+    "segment": {
+      "oneOf": [
+        { "$ref": "#/$defs/textSegment" },
+        { "$ref": "#/$defs/rubySegment" }
+      ]
+    },
+    "segmentList": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/segment"
+      }
+    },
+    "question": {
+      "type": "object",
+      "required": [
+        "id",
+        "level",
+        "pos",
+        "kanji_grade_max",
+        "question_en",
+        "choices_en",
+        "answer_index",
+        "translation_ja_segments",
+        "explanation_segments"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]*$",
+          "description": "一意の問題ID（例: g3-001, gp2-001, g2-001）"
+        },
+        "level": {
+          "type": "string",
+          "enum": ["3", "pre2", "2"],
+          "description": "英検の級（3級 / 準2級 / 2級）"
+        },
+        "pos": {
+          "type": "string",
+          "minLength": 1,
+          "description": "品詞または出題カテゴリ",
+          "examples": ["noun", "verb", "adjective", "adverb", "idiom", "sentence"]
+        },
+        "kanji_grade_max": {
+          "type": "integer",
+          "enum": [1, 2],
+          "description": "日本語セグメントで許可する最大配当学年（1=小1のみ, 2=小1〜小2）"
+        },
+        "question_en": {
+          "type": "string",
+          "minLength": 1,
+          "description": "英語の問題文（空欄は _____ 等で表記）"
+        },
+        "choices_en": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "4つの英語選択肢（重複不可）"
+        },
+        "answer_index": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "正解選択肢の0始まりインデックス（0..3）"
+        },
+        "translation_ja_segments": {
+          "$ref": "#/$defs/segmentList",
+          "description": "問題文の日本語訳（セグメント配列）"
+        },
+        "explanation_segments": {
+          "$ref": "#/$defs/segmentList",
+          "description": "解説文（セグメント配列）"
+        },
+        "hint_segments": {
+          "$ref": "#/$defs/segmentList",
+          "description": "任意：ヒント文（セグメント配列）"
+        },
+        "speech_text": {
+          "type": "string",
+          "minLength": 1,
+          "description": "任意：Web Speech API 用の読み上げ英文（省略時は question_en を使用）"
+        }
+      }
+    }
+  }
+}
