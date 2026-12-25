@@ -1,0 +1,247 @@
+[
+  {
+    "id": "ep2-023",
+    "level": "pre2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "You should _____ down on sugar to stay in good shape.",
+    "choices_en": ["cut", "sit", "lie", "fall"],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      { "type": "ruby", "base": "体", "rt": "からだ" },
+      { "type": "text", "value": "を げんきに たもつために、さとうを へらす べきです。" }
+    ],
+    "explanation_segments": [
+      { "type": "text", "value": "cut down on", "lang": "en" },
+      { "type": "text", "value": " は「〜の りょうを へらす」という じゅくごです。あまいものや " },
+      { "type": "ruby", "base": "買", "rt": "か" },
+      { "type": "text", "value": "いものを へらす " },
+      { "type": "ruby", "base": "時", "rt": "とき" },
+      { "type": "text", "value": "にも つかえます。" }
+    ]
+  },
+  {
+    "id": "ep2-024",
+    "level": "pre2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "Please _____ in this form with your name and phone number.",
+    "choices_en": ["go", "fill", "jump", "stand"],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      { "type": "text", "value": "この かみに なまえと でんわばんごうを " },
+      { "type": "ruby", "base": "書", "rt": "か" },
+      { "type": "text", "value": "きこんで ください。" }
+    ],
+    "explanation_segments": [
+      { "type": "text", "value": "fill in", "lang": "en" },
+      { "type": "text", "value": " は「（かみなどに）" },
+      { "type": "ruby", "base": "書", "rt": "か" },
+      { "type": "text", "value": "きこむ」という じゅくごです。" },
+      { "type": "text", "value": "fill out", "lang": "en" },
+      { "type": "text", "value": " も ほぼ " },
+      { "type": "ruby", "base": "同", "rt": "おな" },
+      { "type": "text", "value": "じ いみで つかいます。" }
+    ]
+  },
+  {
+    "id": "ep2-025",
+    "level": "pre2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "Could you _____ me back after the meeting finishes?",
+    "choices_en": ["sing", "grow", "call", "swim"],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      { "type": "ruby", "base": "話", "rt": "はな" },
+      { "type": "text", "value": "し" },
+      { "type": "ruby", "base": "合", "rt": "あ" },
+      { "type": "text", "value": "いが おわった " },
+      { "type": "ruby", "base": "後", "rt": "あと" },
+      { "type": "text", "value": "で、わたしに でんわを かけなおして くれませんか。" }
+    ],
+    "explanation_segments": [
+      { "type": "text", "value": "call ... back", "lang": "en" },
+      { "type": "text", "value": " は「でんわを かけなおす」という じゅくごです。" },
+      { "type": "ruby", "base": "後", "rt": "あと" },
+      { "type": "text", "value": "で れんらくして ほしい " },
+      { "type": "ruby", "base": "時", "rt": "とき" },
+      { "type": "text", "value": "に よく つかいます。" }
+    ]
+  },
+  {
+    "id": "ep2-026",
+    "level": "pre2",
+    "pos": "expression",
+    "kanji_grade_max": 2,
+    "question_en": "A: Can I use your charger? B: _____, go right ahead.",
+    "choices_en": ["Never", "Slowly", "Hardly", "Sure"],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      { "type": "text", "value": "A", "lang": "en" },
+      { "type": "text", "value": "：じゅうでんきを つかっても いいですか。" },
+      { "type": "text", "value": "B", "lang": "en" },
+      { "type": "text", "value": "：もちろん、どうぞ つかって ください。" }
+    ],
+    "explanation_segments": [
+      { "type": "text", "value": "Sure", "lang": "en" },
+      { "type": "text", "value": " は「いいよ・もちろん」と こころよく オッケーする ときの かいわひょうげんです。" }
+    ]
+  },
+  {
+    "id": "ep2-027",
+    "level": "pre2",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "I need to _____ whether to join the tennis club or the art club.",
+    "choices_en": ["decide", "freeze", "spill", "boil"],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      { "type": "text", "value": "テニスぶと びじゅつぶの どちらに はいるか、きめる ひつようが あります。" }
+    ],
+    "explanation_segments": [
+      { "type": "text", "value": "decide", "lang": "en" },
+      { "type": "text", "value": " は「きめる」という いみです。" },
+      { "type": "text", "value": "whether A or B", "lang": "en" },
+      { "type": "text", "value": " で「" },
+      { "type": "text", "value": "A", "lang": "en" },
+      { "type": "text", "value": " か " },
+      { "type": "text", "value": "B", "lang": "en" },
+      { "type": "text", "value": " か」と なるため、きめる が ぴったりです。" }
+    ]
+  },
+  {
+    "id": "ep2-028",
+    "level": "pre2",
+    "pos": "expression",
+    "kanji_grade_max": 2,
+    "question_en": "A: Thank you so much for your help! B: Don't _____ it.",
+    "choices_en": ["break", "mention", "invent", "cancel"],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      { "type": "text", "value": "A", "lang": "en" },
+      { "type": "text", "value": "：てつだって くれて ほんとうに ありがとう。" },
+      { "type": "text", "value": "B", "lang": "en" },
+      { "type": "text", "value": "：どういたしまして。" }
+    ],
+    "explanation_segments": [
+      { "type": "text", "value": "Don't mention it.", "lang": "en" },
+      { "type": "text", "value": " は「きに しないで・どういたしまして」という かいわひょうげんです。" },
+      { "type": "text", "value": "You're welcome.", "lang": "en" },
+      { "type": "text", "value": " と おなじ ように つかいます。" }
+    ]
+  },
+  {
+    "id": "e2-012",
+    "level": "2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "After moving abroad, she struggled to _____ in with her new classmates.",
+    "choices_en": ["break", "drop", "fit", "hang"],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      { "type": "ruby", "base": "外国", "rt": "がいこく" },
+      { "type": "text", "value": "に ひっこした " },
+      { "type": "ruby", "base": "後", "rt": "あと" },
+      { "type": "text", "value": "、かのじょは " },
+      { "type": "ruby", "base": "新", "rt": "あたら" },
+      { "type": "text", "value": "しい クラスメイトと なじむのに くろうしました。" }
+    ],
+    "explanation_segments": [
+      { "type": "text", "value": "fit in with", "lang": "en" },
+      { "type": "text", "value": " は「まわりの " },
+      { "type": "ruby", "base": "人", "rt": "ひと" },
+      { "type": "text", "value": "や グループに なじむ」という じゅくごです。" }
+    ]
+  },
+  {
+    "id": "e2-013",
+    "level": "2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "We need to _____ out how the error happened in the report.",
+    "choices_en": ["blow", "slip", "tear", "figure"],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      { "type": "text", "value": "わたしたちは、レポートの まちがいが どのように おきたかを ときあかす ひつようが あります。" }
+    ],
+    "explanation_segments": [
+      { "type": "text", "value": "figure out", "lang": "en" },
+      { "type": "text", "value": " は「" },
+      { "type": "ruby", "base": "考", "rt": "かんが" },
+      { "type": "text", "value": "えて わかる・かいけつする」という じゅくごです。" },
+      { "type": "ruby", "base": "前後", "rt": "ぜんご" },
+      { "type": "text", "value": "の ぶんみゃくから " },
+      { "type": "ruby", "base": "答", "rt": "こた" },
+      { "type": "text", "value": "えを みつける " },
+      { "type": "ruby", "base": "時", "rt": "とき" },
+      { "type": "text", "value": "にも つかいます。" }
+    ]
+  },
+  {
+    "id": "e2-014",
+    "level": "2",
+    "pos": "expression",
+    "kanji_grade_max": 2,
+    "question_en": "A: I'm sorry I broke your cup. B: That's all right. It doesn't _____.",
+    "choices_en": ["matter", "repeat", "expand", "borrow"],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      { "type": "text", "value": "A", "lang": "en" },
+      { "type": "text", "value": "：コップを わってしまって ごめんなさい。" },
+      { "type": "text", "value": "B", "lang": "en" },
+      { "type": "text", "value": "：だいじょうぶ。きに しないで いいよ。" }
+    ],
+    "explanation_segments": [
+      { "type": "text", "value": "It doesn't matter.", "lang": "en" },
+      { "type": "text", "value": " は「だいじな ことでは ない・きに しなくて いい」という かいわひょうげんです。" }
+    ]
+  },
+  {
+    "id": "e2-015",
+    "level": "2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "Despite his busy schedule, he managed to _____ up with the latest news.",
+    "choices_en": ["drop", "keep", "bend", "pour"],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      { "type": "text", "value": "いそがしい よていのなかでも、かれは あたらしい ニュースを おいかけつづけました。" }
+    ],
+    "explanation_segments": [
+      { "type": "text", "value": "keep up with", "lang": "en" },
+      { "type": "text", "value": " は「〜に おくれずに ついていく」という じゅくごです。" },
+      { "type": "text", "value": "latest news", "lang": "en" },
+      { "type": "text", "value": " は「いちばん " },
+      { "type": "ruby", "base": "新", "rt": "あたら" },
+      { "type": "text", "value": "しい ニュース」です。" }
+    ]
+  },
+  {
+    "id": "e2-016",
+    "level": "2",
+    "pos": "expression",
+    "kanji_grade_max": 2,
+    "question_en": "A: Could I speak to Ms. Sato? B: _____ on a second, please.",
+    "choices_en": ["Fly", "Swim", "Hold", "Melt"],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      { "type": "text", "value": "A", "lang": "en" },
+      { "type": "text", "value": "：さとうさんに お" },
+      { "type": "ruby", "base": "話", "rt": "はな" },
+      { "type": "text", "value": "し できますか。" },
+      { "type": "text", "value": "B", "lang": "en" },
+      { "type": "text", "value": "：" },
+      { "type": "ruby", "base": "少", "rt": "すこ" },
+      { "type": "text", "value": "し まって くださいね。" }
+    ],
+    "explanation_segments": [
+      { "type": "text", "value": "Hold on a second.", "lang": "en" },
+      { "type": "text", "value": " は、でんわや かいわで「" },
+      { "type": "ruby", "base": "少", "rt": "すこ" },
+      { "type": "text", "value": "し まって ください」と " },
+      { "type": "ruby", "base": "言", "rt": "い" },
+      { "type": "text", "value": "う ときの ていばんひょうげんです。" }
+    ]
+  }
+]

@@ -1,0 +1,6838 @@
+[
+  {
+    "id": "g3-001",
+    "level": "3",
+    "pos": "verb",
+    "kanji_grade_max": 1,
+    "question_en": "I will _____ a book from the library.",
+    "choices_en": [
+      "borrow",
+      "sell",
+      "climb",
+      "wash"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "わたしは としょかんから "
+      },
+      {
+        "type": "ruby",
+        "base": "本",
+        "rt": "ほん"
+      },
+      {
+        "type": "text",
+        "value": "を かります。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "borrow",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「かりる」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "from",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " と いっしょに つかいます。"
+      },
+      {
+        "type": "ruby",
+        "base": "学校",
+        "rt": "がっこう"
+      },
+      {
+        "type": "text",
+        "value": "の "
+      },
+      {
+        "type": "ruby",
+        "base": "本",
+        "rt": "ほん"
+      },
+      {
+        "type": "text",
+        "value": "を かりるときも、"
+      },
+      {
+        "type": "text",
+        "value": "borrow a book",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " と いいます。"
+      }
+    ]
+  },
+  {
+    "id": "gp2-001",
+    "level": "pre2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "Our club had to _____ off the picnic because of heavy rain.",
+    "choices_en": [
+      "put",
+      "turn",
+      "get",
+      "take"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "大雨",
+        "rt": "おおあめ"
+      },
+      {
+        "type": "text",
+        "value": "のため、わたしたちの クラブは ピクニックを のばす ことに なりました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "put off",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「よていを "
+      },
+      {
+        "type": "ruby",
+        "base": "後",
+        "rt": "あと"
+      },
+      {
+        "type": "text",
+        "value": "に のばす」という じゅくごです。"
+      },
+      {
+        "type": "ruby",
+        "base": "強",
+        "rt": "つよ"
+      },
+      {
+        "type": "text",
+        "value": "い "
+      },
+      {
+        "type": "ruby",
+        "base": "雨",
+        "rt": "あめ"
+      },
+      {
+        "type": "text",
+        "value": "で "
+      },
+      {
+        "type": "ruby",
+        "base": "外",
+        "rt": "そと"
+      },
+      {
+        "type": "text",
+        "value": "に "
+      },
+      {
+        "type": "ruby",
+        "base": "行",
+        "rt": "い"
+      },
+      {
+        "type": "text",
+        "value": "けない "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "などに つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "g2-001",
+    "level": "2",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "The city wants to _____ the amount of plastic waste.",
+    "choices_en": [
+      "reduce",
+      "create",
+      "ignore",
+      "repeat"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "その "
+      },
+      {
+        "type": "ruby",
+        "base": "市",
+        "rt": "し"
+      },
+      {
+        "type": "text",
+        "value": "は、プラスチックの ごみの りょうを へらしたいと "
+      },
+      {
+        "type": "ruby",
+        "base": "思",
+        "rt": "おも"
+      },
+      {
+        "type": "text",
+        "value": "って います。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "reduce",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「りょうや "
+      },
+      {
+        "type": "ruby",
+        "base": "数",
+        "rt": "かず"
+      },
+      {
+        "type": "text",
+        "value": "を "
+      },
+      {
+        "type": "ruby",
+        "base": "少",
+        "rt": "すく"
+      },
+      {
+        "type": "text",
+        "value": "なくする」という いみです。ごみや お"
+      },
+      {
+        "type": "ruby",
+        "base": "金",
+        "rt": "かね"
+      },
+      {
+        "type": "text",
+        "value": "を へらす "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "に つかいます。はんたいの いみは "
+      },
+      {
+        "type": "text",
+        "value": "increase",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（ふやす）です。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-3-002",
+    "level": "3",
+    "pos": "verb",
+    "kanji_grade_max": 1,
+    "question_en": "We should _____ our hands before lunch.",
+    "choices_en": [
+      "draw",
+      "wash",
+      "read",
+      "ride"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "わたしたちは おひるごはんの まえに "
+      },
+      {
+        "type": "ruby",
+        "base": "手",
+        "rt": "て"
+      },
+      {
+        "type": "text",
+        "value": "を あらう べきです。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "wash",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「あらう」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "wash your hands",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " で「"
+      },
+      {
+        "type": "ruby",
+        "base": "手",
+        "rt": "て"
+      },
+      {
+        "type": "text",
+        "value": "を あらう」になります。"
+      },
+      {
+        "type": "text",
+        "value": "draw",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「えを かく」です。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-3-003",
+    "level": "3",
+    "pos": "adjective",
+    "kanji_grade_max": 1,
+    "question_en": "This park is very _____ on sunny Sundays.",
+    "choices_en": [
+      "heavy",
+      "sleepy",
+      "popular",
+      "empty"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "この こうえんは、はれた にちよう"
+      },
+      {
+        "type": "ruby",
+        "base": "日",
+        "rt": "び"
+      },
+      {
+        "type": "text",
+        "value": "に とても にんきが あります。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "popular",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「にんきが ある」という いみです。たくさんの "
+      },
+      {
+        "type": "ruby",
+        "base": "人",
+        "rt": "ひと"
+      },
+      {
+        "type": "text",
+        "value": "が あつまる "
+      },
+      {
+        "type": "ruby",
+        "base": "町",
+        "rt": "まち"
+      },
+      {
+        "type": "text",
+        "value": "や みせ にも つかえます。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-3-004",
+    "level": "3",
+    "pos": "verb",
+    "kanji_grade_max": 1,
+    "question_en": "Ken wants to _____ his friend to his birthday party.",
+    "choices_en": [
+      "forget",
+      "break",
+      "catch",
+      "invite"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "ケンは、たんじょう"
+      },
+      {
+        "type": "ruby",
+        "base": "日",
+        "rt": "び"
+      },
+      {
+        "type": "text",
+        "value": "の パーティーに ともだちを まねきたいと おもって います。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "invite",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「まねく・さそう」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "invite ... to",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " の かたちで「〜に "
+      },
+      {
+        "type": "ruby",
+        "base": "人",
+        "rt": "ひと"
+      },
+      {
+        "type": "text",
+        "value": "を まねく」と いいます。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-3-005",
+    "level": "3",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "Please _____ care of my cat while I am away.",
+    "choices_en": [
+      "take",
+      "make",
+      "give",
+      "keep"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "わたしが "
+      },
+      {
+        "type": "ruby",
+        "base": "家",
+        "rt": "いえ"
+      },
+      {
+        "type": "text",
+        "value": "に いない "
+      },
+      {
+        "type": "ruby",
+        "base": "間",
+        "rt": "あいだ"
+      },
+      {
+        "type": "text",
+        "value": "、わたしの ねこの せわを して ください。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "take care of",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「〜の せわを する・だいじに する」という じゅくごです。"
+      },
+      {
+        "type": "ruby",
+        "base": "犬",
+        "rt": "いぬ"
+      },
+      {
+        "type": "text",
+        "value": "や ねこ、"
+      },
+      {
+        "type": "ruby",
+        "base": "妹",
+        "rt": "いもうと"
+      },
+      {
+        "type": "text",
+        "value": "の せわを する "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "に つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-3-006",
+    "level": "3",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "Mika likes to _____ pictures of animals in the park.",
+    "choices_en": [
+      "visit",
+      "draw",
+      "sell",
+      "build"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "ミカは、こうえんで どうぶつの "
+      },
+      {
+        "type": "ruby",
+        "base": "絵",
+        "rt": "え"
+      },
+      {
+        "type": "text",
+        "value": "を かくのが すきです。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "draw",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「えんぴつや ペンで "
+      },
+      {
+        "type": "ruby",
+        "base": "絵",
+        "rt": "え"
+      },
+      {
+        "type": "text",
+        "value": "を かく」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "visit",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「たずねる」、"
+      },
+      {
+        "type": "text",
+        "value": "sell",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「"
+      },
+      {
+        "type": "ruby",
+        "base": "売",
+        "rt": "う"
+      },
+      {
+        "type": "text",
+        "value": "る」です。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-3-007",
+    "level": "3",
+    "pos": "noun",
+    "kanji_grade_max": 2,
+    "question_en": "Wait a moment. I will check the _____ to see when the train leaves.",
+    "choices_en": [
+      "window",
+      "pocket",
+      "schedule",
+      "kitchen"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "少",
+        "rt": "すこ"
+      },
+      {
+        "type": "text",
+        "value": "し まって ください。"
+      },
+      {
+        "type": "ruby",
+        "base": "電車",
+        "rt": "でんしゃ"
+      },
+      {
+        "type": "text",
+        "value": "が いつ "
+      },
+      {
+        "type": "ruby",
+        "base": "出",
+        "rt": "で"
+      },
+      {
+        "type": "text",
+        "value": "るか よていを "
+      },
+      {
+        "type": "ruby",
+        "base": "見",
+        "rt": "み"
+      },
+      {
+        "type": "text",
+        "value": "ます。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "schedule",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「よてい・"
+      },
+      {
+        "type": "ruby",
+        "base": "時間",
+        "rt": "じかん"
+      },
+      {
+        "type": "text",
+        "value": "ひょう」という いみです。"
+      },
+      {
+        "type": "ruby",
+        "base": "電車",
+        "rt": "でんしゃ"
+      },
+      {
+        "type": "text",
+        "value": "や "
+      },
+      {
+        "type": "ruby",
+        "base": "学校",
+        "rt": "がっこう"
+      },
+      {
+        "type": "text",
+        "value": "の よていを たしかめる "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "に つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-3-008",
+    "level": "3",
+    "pos": "adverb",
+    "kanji_grade_max": 2,
+    "question_en": "Be careful! Please drive _____ on this wet road.",
+    "choices_en": [
+      "loudly",
+      "brightly",
+      "already",
+      "slowly"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "気",
+        "rt": "き"
+      },
+      {
+        "type": "text",
+        "value": "を つけて ください。ぬれた "
+      },
+      {
+        "type": "ruby",
+        "base": "道",
+        "rt": "みち"
+      },
+      {
+        "type": "text",
+        "value": "では、ゆっくり "
+      },
+      {
+        "type": "ruby",
+        "base": "車",
+        "rt": "くるま"
+      },
+      {
+        "type": "text",
+        "value": "を うんてんして ください。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "slowly",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「ゆっくりと」という いみです。"
+      },
+      {
+        "type": "ruby",
+        "base": "雨",
+        "rt": "あめ"
+      },
+      {
+        "type": "text",
+        "value": "で ぬれた "
+      },
+      {
+        "type": "ruby",
+        "base": "道",
+        "rt": "みち"
+      },
+      {
+        "type": "text",
+        "value": "や、"
+      },
+      {
+        "type": "ruby",
+        "base": "歩",
+        "rt": "ある"
+      },
+      {
+        "type": "text",
+        "value": "く "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "・"
+      },
+      {
+        "type": "ruby",
+        "base": "話",
+        "rt": "はな"
+      },
+      {
+        "type": "text",
+        "value": "す "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "に つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-3-009",
+    "level": "3",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "Tom _____ his keys, so he cannot open the door.",
+    "choices_en": [
+      "lost",
+      "bought",
+      "won",
+      "sent"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "トムは かぎを なくしたので、"
+      },
+      {
+        "type": "ruby",
+        "base": "戸",
+        "rt": "と"
+      },
+      {
+        "type": "text",
+        "value": "を あけられません。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "lost",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は "
+      },
+      {
+        "type": "text",
+        "value": "lose",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（なくす・まける）の かこけいです。かぎや "
+      },
+      {
+        "type": "ruby",
+        "base": "本",
+        "rt": "ほん"
+      },
+      {
+        "type": "text",
+        "value": "を なくして "
+      },
+      {
+        "type": "ruby",
+        "base": "見",
+        "rt": "み"
+      },
+      {
+        "type": "text",
+        "value": "つからない "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "に つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-3-010",
+    "level": "3",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "I am looking _____ to seeing my grandmother next week.",
+    "choices_en": [
+      "up",
+      "forward",
+      "down",
+      "after"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "わたしは "
+      },
+      {
+        "type": "ruby",
+        "base": "来週",
+        "rt": "らいしゅう"
+      },
+      {
+        "type": "text",
+        "value": "、おばあちゃんに "
+      },
+      {
+        "type": "ruby",
+        "base": "会",
+        "rt": "あ"
+      },
+      {
+        "type": "text",
+        "value": "うのを "
+      },
+      {
+        "type": "ruby",
+        "base": "楽",
+        "rt": "たの"
+      },
+      {
+        "type": "text",
+        "value": "しみにして います。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "look forward to",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「〜を "
+      },
+      {
+        "type": "ruby",
+        "base": "楽",
+        "rt": "たの"
+      },
+      {
+        "type": "text",
+        "value": "しみに まつ」という じゅくごです。"
+      },
+      {
+        "type": "text",
+        "value": "to",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " の うしろには "
+      },
+      {
+        "type": "text",
+        "value": "seeing",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " の ように "
+      },
+      {
+        "type": "text",
+        "value": "-ing",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " の かたちが "
+      },
+      {
+        "type": "ruby",
+        "base": "来",
+        "rt": "き"
+      },
+      {
+        "type": "text",
+        "value": "ます。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-3-011",
+    "level": "3",
+    "pos": "adjective",
+    "kanji_grade_max": 2,
+    "question_en": "The math test was very _____, so everyone got a high score.",
+    "choices_en": [
+      "dangerous",
+      "dark",
+      "easy",
+      "noisy"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "算数",
+        "rt": "さんすう"
+      },
+      {
+        "type": "text",
+        "value": "の テストは とても やさしかったので、みんな "
+      },
+      {
+        "type": "ruby",
+        "base": "高",
+        "rt": "たか"
+      },
+      {
+        "type": "text",
+        "value": "い "
+      },
+      {
+        "type": "ruby",
+        "base": "点",
+        "rt": "てん"
+      },
+      {
+        "type": "text",
+        "value": "を とりました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "easy",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「やさしい・かんたん」という いみです。はんたいの いみは "
+      },
+      {
+        "type": "text",
+        "value": "difficult",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（むずかしい）です。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-pre2-002",
+    "level": "pre2",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "The guide tried to _____ the history of the old castle clearly.",
+    "choices_en": [
+      "cancel",
+      "explain",
+      "spill",
+      "borrow"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "あんないやくは、"
+      },
+      {
+        "type": "ruby",
+        "base": "古",
+        "rt": "ふる"
+      },
+      {
+        "type": "text",
+        "value": "い おしろの れきしを わかりやすく せつめいしようと しました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "explain",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「わかりやすく "
+      },
+      {
+        "type": "ruby",
+        "base": "話",
+        "rt": "はな"
+      },
+      {
+        "type": "text",
+        "value": "す・せつめいする」という いみです。"
+      },
+      {
+        "type": "ruby",
+        "base": "友",
+        "rt": "とも"
+      },
+      {
+        "type": "text",
+        "value": "だちに ルールを "
+      },
+      {
+        "type": "ruby",
+        "base": "教",
+        "rt": "おし"
+      },
+      {
+        "type": "text",
+        "value": "える "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "にも つかえます。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-pre2-003",
+    "level": "pre2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "Don't _____ up even when the problem seems difficult.",
+    "choices_en": [
+      "put",
+      "turn",
+      "give",
+      "run"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "もんだいが むずかしく "
+      },
+      {
+        "type": "ruby",
+        "base": "見",
+        "rt": "み"
+      },
+      {
+        "type": "text",
+        "value": "える "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "でも、あきらめないで ください。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "give up",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「あきらめる・やめてしまう」という じゅくごです。"
+      },
+      {
+        "type": "text",
+        "value": "Don't give up!",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「あきらめないで！」と "
+      },
+      {
+        "type": "ruby",
+        "base": "強",
+        "rt": "つよ"
+      },
+      {
+        "type": "text",
+        "value": "く はげます "
+      },
+      {
+        "type": "ruby",
+        "base": "言",
+        "rt": "こと"
+      },
+      {
+        "type": "text",
+        "value": "ばです。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-pre2-004",
+    "level": "pre2",
+    "pos": "noun",
+    "kanji_grade_max": 2,
+    "question_en": "My father made a _____ at the restaurant for six people.",
+    "choices_en": [
+      "noise",
+      "season",
+      "habit",
+      "reservation"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "父",
+        "rt": "ちち"
+      },
+      {
+        "type": "text",
+        "value": "は レストランに "
+      },
+      {
+        "type": "ruby",
+        "base": "六人",
+        "rt": "ろくにん"
+      },
+      {
+        "type": "text",
+        "value": "ぶんで よやくを しました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "reservation",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「よやく」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "make a reservation",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " で「"
+      },
+      {
+        "type": "ruby",
+        "base": "店",
+        "rt": "みせ"
+      },
+      {
+        "type": "text",
+        "value": "や ホテルを よやくする」になります。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-pre2-005",
+    "level": "pre2",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "Please _____ me to bring my umbrella before I leave.",
+    "choices_en": [
+      "remind",
+      "repair",
+      "freeze",
+      "measure"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "家",
+        "rt": "いえ"
+      },
+      {
+        "type": "text",
+        "value": "を "
+      },
+      {
+        "type": "ruby",
+        "base": "出",
+        "rt": "で"
+      },
+      {
+        "type": "text",
+        "value": "る "
+      },
+      {
+        "type": "ruby",
+        "base": "前",
+        "rt": "まえ"
+      },
+      {
+        "type": "text",
+        "value": "に、かさを もって "
+      },
+      {
+        "type": "ruby",
+        "base": "行",
+        "rt": "い"
+      },
+      {
+        "type": "text",
+        "value": "くことを "
+      },
+      {
+        "type": "ruby",
+        "base": "思",
+        "rt": "おも"
+      },
+      {
+        "type": "text",
+        "value": "い"
+      },
+      {
+        "type": "ruby",
+        "base": "出",
+        "rt": "だ"
+      },
+      {
+        "type": "text",
+        "value": "させて ください。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "remind",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「"
+      },
+      {
+        "type": "ruby",
+        "base": "思",
+        "rt": "おも"
+      },
+      {
+        "type": "text",
+        "value": "い"
+      },
+      {
+        "type": "ruby",
+        "base": "出",
+        "rt": "だ"
+      },
+      {
+        "type": "text",
+        "value": "させる・ちゅういする」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "remind A to do",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " で「"
+      },
+      {
+        "type": "text",
+        "value": "A",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "に 〜するよう つたえる」と いいます。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-pre2-006",
+    "level": "pre2",
+    "pos": "adjective",
+    "kanji_grade_max": 2,
+    "question_en": "This app is very _____ because you can buy tickets on your phone.",
+    "choices_en": [
+      "sleepy",
+      "convenient",
+      "shallow",
+      "bitter"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "この アプリは スマホで きっぷを "
+      },
+      {
+        "type": "ruby",
+        "base": "買",
+        "rt": "か"
+      },
+      {
+        "type": "text",
+        "value": "えるので、とても べんりです。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "convenient",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「べんり・つかいやすい」という いみです。えきや "
+      },
+      {
+        "type": "ruby",
+        "base": "店",
+        "rt": "みせ"
+      },
+      {
+        "type": "text",
+        "value": "が "
+      },
+      {
+        "type": "ruby",
+        "base": "近",
+        "rt": "ちか"
+      },
+      {
+        "type": "text",
+        "value": "くて べんりな "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "にも つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-pre2-007",
+    "level": "pre2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "My sister finally _____ out where she had left her ring.",
+    "choices_en": [
+      "took",
+      "ran",
+      "found",
+      "called"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "姉",
+        "rt": "あね"
+      },
+      {
+        "type": "text",
+        "value": "は とうとう、ゆびわを どこに おいたか "
+      },
+      {
+        "type": "ruby",
+        "base": "知",
+        "rt": "し"
+      },
+      {
+        "type": "text",
+        "value": "ることが できました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "find out",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（かこけい："
+      },
+      {
+        "type": "text",
+        "value": "found out",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "）は「しらべて わかる・"
+      },
+      {
+        "type": "ruby",
+        "base": "見",
+        "rt": "み"
+      },
+      {
+        "type": "text",
+        "value": "つける」という じゅくごです。"
+      },
+      {
+        "type": "text",
+        "value": "ran out",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「なくなる」です。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-pre2-008",
+    "level": "pre2",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "They decided to _____ the outdoor concert because of the storm.",
+    "choices_en": [
+      "invent",
+      "belong",
+      "borrow",
+      "cancel"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "あらしのため、かれらは "
+      },
+      {
+        "type": "ruby",
+        "base": "外",
+        "rt": "そと"
+      },
+      {
+        "type": "text",
+        "value": "の コンサートを とりやめる ことに きめました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "cancel",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「よていを とりやめる」という いみです。"
+      },
+      {
+        "type": "ruby",
+        "base": "大雨",
+        "rt": "おおあめ"
+      },
+      {
+        "type": "text",
+        "value": "や "
+      },
+      {
+        "type": "ruby",
+        "base": "大風",
+        "rt": "おおかぜ"
+      },
+      {
+        "type": "text",
+        "value": "で "
+      },
+      {
+        "type": "ruby",
+        "base": "電車",
+        "rt": "でんしゃ"
+      },
+      {
+        "type": "text",
+        "value": "が "
+      },
+      {
+        "type": "ruby",
+        "base": "止",
+        "rt": "と"
+      },
+      {
+        "type": "text",
+        "value": "まる "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "にも つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-pre2-009",
+    "level": "pre2",
+    "pos": "adverb",
+    "kanji_grade_max": 2,
+    "question_en": "It started to snow _____, so the roads quickly turned white.",
+    "choices_en": [
+      "suddenly",
+      "softly",
+      "politely",
+      "weekly"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "きゅうに "
+      },
+      {
+        "type": "ruby",
+        "base": "雪",
+        "rt": "ゆき"
+      },
+      {
+        "type": "text",
+        "value": "が ふり"
+      },
+      {
+        "type": "ruby",
+        "base": "出",
+        "rt": "だ"
+      },
+      {
+        "type": "text",
+        "value": "したので、"
+      },
+      {
+        "type": "ruby",
+        "base": "道",
+        "rt": "みち"
+      },
+      {
+        "type": "text",
+        "value": "は すぐに "
+      },
+      {
+        "type": "ruby",
+        "base": "白",
+        "rt": "しろ"
+      },
+      {
+        "type": "text",
+        "value": "く なりました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "suddenly",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「きゅうに・とつぜん」という いみです。"
+      },
+      {
+        "type": "ruby",
+        "base": "天気",
+        "rt": "てんき"
+      },
+      {
+        "type": "text",
+        "value": "が きゅうに かわる "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "などに よく つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-pre2-010",
+    "level": "pre2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "Our car _____ out of gas on the way to the mountain.",
+    "choices_en": [
+      "went",
+      "ran",
+      "came",
+      "got"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "山",
+        "rt": "やま"
+      },
+      {
+        "type": "text",
+        "value": "へ "
+      },
+      {
+        "type": "ruby",
+        "base": "行",
+        "rt": "い"
+      },
+      {
+        "type": "text",
+        "value": "く とちゅうで、わたしたちの "
+      },
+      {
+        "type": "ruby",
+        "base": "車",
+        "rt": "くるま"
+      },
+      {
+        "type": "text",
+        "value": "の ガソリンが なくなりました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "run out of",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（かこけい："
+      },
+      {
+        "type": "text",
+        "value": "ran out of",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "）は「〜を つかいきる・なくなる」という じゅくごです。"
+      },
+      {
+        "type": "ruby",
+        "base": "時間",
+        "rt": "じかん"
+      },
+      {
+        "type": "text",
+        "value": "や "
+      },
+      {
+        "type": "ruby",
+        "base": "水",
+        "rt": "みず"
+      },
+      {
+        "type": "text",
+        "value": "が なくなる "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "にも つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-pre2-011",
+    "level": "pre2",
+    "pos": "noun",
+    "kanji_grade_max": 2,
+    "question_en": "Exercise and good sleep are good for your _____.",
+    "choices_en": [
+      "luggage",
+      "traffic",
+      "health",
+      "salary"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "うんどうと よく ねむる ことは、あなたの "
+      },
+      {
+        "type": "ruby",
+        "base": "体",
+        "rt": "からだ"
+      },
+      {
+        "type": "text",
+        "value": "の げんきに よいです。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "health",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「けんこう・"
+      },
+      {
+        "type": "ruby",
+        "base": "体",
+        "rt": "からだ"
+      },
+      {
+        "type": "text",
+        "value": "の げんき」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "good for your health",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " で「"
+      },
+      {
+        "type": "ruby",
+        "base": "体",
+        "rt": "からだ"
+      },
+      {
+        "type": "text",
+        "value": "に よい」になります。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-2-002",
+    "level": "2",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "Regular practice will help you _____ your English speaking skills.",
+    "choices_en": [
+      "abandon",
+      "postpone",
+      "confuse",
+      "improve"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "毎日",
+        "rt": "まいにち"
+      },
+      {
+        "type": "text",
+        "value": "の れんしゅうは、えい"
+      },
+      {
+        "type": "ruby",
+        "base": "語",
+        "rt": "ご"
+      },
+      {
+        "type": "text",
+        "value": "を "
+      },
+      {
+        "type": "ruby",
+        "base": "話",
+        "rt": "はな"
+      },
+      {
+        "type": "text",
+        "value": "す "
+      },
+      {
+        "type": "ruby",
+        "base": "力",
+        "rt": "ちから"
+      },
+      {
+        "type": "text",
+        "value": "を よく するのに やくだちます。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "improve",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「よく する・じょうずに なる」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "postpone",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「"
+      },
+      {
+        "type": "ruby",
+        "base": "後",
+        "rt": "あと"
+      },
+      {
+        "type": "text",
+        "value": "に のばす」、"
+      },
+      {
+        "type": "text",
+        "value": "abandon",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「すてる」です。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-2-003",
+    "level": "2",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "She tried to _____ her brother to join the volunteer group.",
+    "choices_en": [
+      "persuade",
+      "pretend",
+      "destroy",
+      "scatter"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "かのじょは、ボランティアの グループに はいるよう "
+      },
+      {
+        "type": "ruby",
+        "base": "兄",
+        "rt": "あに"
+      },
+      {
+        "type": "text",
+        "value": "を せっとく しようと しました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "persuade",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「"
+      },
+      {
+        "type": "ruby",
+        "base": "話",
+        "rt": "はな"
+      },
+      {
+        "type": "text",
+        "value": "して なっとくさせる」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "persuade A to do",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " で「"
+      },
+      {
+        "type": "text",
+        "value": "A",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "に 〜するよう "
+      },
+      {
+        "type": "ruby",
+        "base": "強",
+        "rt": "つよ"
+      },
+      {
+        "type": "text",
+        "value": "く すすめる」と いいます。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-2-004",
+    "level": "2",
+    "pos": "noun",
+    "kanji_grade_max": 2,
+    "question_en": "Solar energy is a clean _____ of power for homes.",
+    "choices_en": [
+      "delay",
+      "source",
+      "crowd",
+      "fault"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "たいようの "
+      },
+      {
+        "type": "ruby",
+        "base": "光",
+        "rt": "ひかり"
+      },
+      {
+        "type": "text",
+        "value": "は、"
+      },
+      {
+        "type": "ruby",
+        "base": "家",
+        "rt": "いえ"
+      },
+      {
+        "type": "text",
+        "value": "の "
+      },
+      {
+        "type": "ruby",
+        "base": "電",
+        "rt": "でん"
+      },
+      {
+        "type": "text",
+        "value": "きを つくる きれいな "
+      },
+      {
+        "type": "ruby",
+        "base": "元",
+        "rt": "もと"
+      },
+      {
+        "type": "text",
+        "value": "です。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "source",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「みなもと・"
+      },
+      {
+        "type": "ruby",
+        "base": "元",
+        "rt": "もと"
+      },
+      {
+        "type": "text",
+        "value": "に なる もの」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "source of power",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " で「"
+      },
+      {
+        "type": "ruby",
+        "base": "力",
+        "rt": "ちから"
+      },
+      {
+        "type": "text",
+        "value": "や "
+      },
+      {
+        "type": "ruby",
+        "base": "電",
+        "rt": "でん"
+      },
+      {
+        "type": "text",
+        "value": "きの "
+      },
+      {
+        "type": "ruby",
+        "base": "元",
+        "rt": "もと"
+      },
+      {
+        "type": "text",
+        "value": "」になります。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-2-005",
+    "level": "2",
+    "pos": "adjective",
+    "kanji_grade_max": 2,
+    "question_en": "Students should have _____ access to books in the school library.",
+    "choices_en": [
+      "jealous",
+      "fragile",
+      "equal",
+      "absent"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "せいとは "
+      },
+      {
+        "type": "ruby",
+        "base": "学校",
+        "rt": "がっこう"
+      },
+      {
+        "type": "text",
+        "value": "の としょしつの "
+      },
+      {
+        "type": "ruby",
+        "base": "本",
+        "rt": "ほん"
+      },
+      {
+        "type": "text",
+        "value": "を、みんな "
+      },
+      {
+        "type": "ruby",
+        "base": "同",
+        "rt": "おな"
+      },
+      {
+        "type": "text",
+        "value": "じ ように つかえる べきです。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "equal",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「"
+      },
+      {
+        "type": "ruby",
+        "base": "同",
+        "rt": "おな"
+      },
+      {
+        "type": "text",
+        "value": "じ・びょうどう」という いみです。"
+      },
+      {
+        "type": "ruby",
+        "base": "数",
+        "rt": "かず"
+      },
+      {
+        "type": "text",
+        "value": "や チャンスが "
+      },
+      {
+        "type": "ruby",
+        "base": "同",
+        "rt": "おな"
+      },
+      {
+        "type": "text",
+        "value": "じ "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "に つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-2-006",
+    "level": "2",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "Wearing thick gloves helps _____ injuries during winter sports.",
+    "choices_en": [
+      "expand",
+      "celebrate",
+      "remind",
+      "prevent"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "あつい てぶくろを つけると、"
+      },
+      {
+        "type": "ruby",
+        "base": "冬",
+        "rt": "ふゆ"
+      },
+      {
+        "type": "text",
+        "value": "の スポーツの けがを ふせぐのに やくだちます。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "prevent",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「わるい ことが おきないよう ふせぐ」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "prevent injuries",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " で「けがを ふせぐ」になります。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-2-007",
+    "level": "2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "Many people _____ on the bus to get to work every day.",
+    "choices_en": [
+      "rely",
+      "point",
+      "drop",
+      "wake"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "多",
+        "rt": "おお"
+      },
+      {
+        "type": "text",
+        "value": "くの "
+      },
+      {
+        "type": "ruby",
+        "base": "人",
+        "rt": "ひと"
+      },
+      {
+        "type": "text",
+        "value": "が "
+      },
+      {
+        "type": "ruby",
+        "base": "毎日",
+        "rt": "まいにち"
+      },
+      {
+        "type": "text",
+        "value": "、しごとに "
+      },
+      {
+        "type": "ruby",
+        "base": "行",
+        "rt": "い"
+      },
+      {
+        "type": "text",
+        "value": "くのに バスに たよって います。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "rely on",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「〜に たよる」という じゅくごです。"
+      },
+      {
+        "type": "text",
+        "value": "depend on",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " と ほぼ "
+      },
+      {
+        "type": "ruby",
+        "base": "同",
+        "rt": "おな"
+      },
+      {
+        "type": "text",
+        "value": "じ いみで つかえます。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-2-008",
+    "level": "2",
+    "pos": "noun",
+    "kanji_grade_max": 2,
+    "question_en": "The new bridge had a positive _____ on the local economy.",
+    "choices_en": [
+      "mistake",
+      "effect",
+      "habit",
+      "recipe"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "新",
+        "rt": "あたら"
+      },
+      {
+        "type": "text",
+        "value": "しい はしは、その "
+      },
+      {
+        "type": "ruby",
+        "base": "町",
+        "rt": "まち"
+      },
+      {
+        "type": "text",
+        "value": "の けいざいに よい えいきょうを あたえました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "effect",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「えいきょう・ききめ」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "have an effect on",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " で「〜に えいきょうを あたえる」という たいせつな かたちです。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-2-009",
+    "level": "2",
+    "pos": "adverb",
+    "kanji_grade_max": 2,
+    "question_en": "The population of the town has increased _____ over the last ten years.",
+    "choices_en": [
+      "accidentally",
+      "rarely",
+      "gradually",
+      "loudly"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "その "
+      },
+      {
+        "type": "ruby",
+        "base": "町",
+        "rt": "まち"
+      },
+      {
+        "type": "text",
+        "value": "の "
+      },
+      {
+        "type": "ruby",
+        "base": "人",
+        "rt": "じん"
+      },
+      {
+        "type": "text",
+        "value": "こうは、この "
+      },
+      {
+        "type": "ruby",
+        "base": "十年",
+        "rt": "じゅうねん"
+      },
+      {
+        "type": "text",
+        "value": "で すこしずつ ふえて きました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "gradually",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「すこしずつ・だんだんと」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "suddenly",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（きゅうに）と "
+      },
+      {
+        "type": "ruby",
+        "base": "合",
+        "rt": "あ"
+      },
+      {
+        "type": "text",
+        "value": "わせて おぼえると べんりです。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-2-010",
+    "level": "2",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "The company plans to _____ its business to three more countries.",
+    "choices_en": [
+      "regret",
+      "forgive",
+      "shrink",
+      "expand"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "その かいしゃは、さらに みっつの "
+      },
+      {
+        "type": "ruby",
+        "base": "国",
+        "rt": "くに"
+      },
+      {
+        "type": "text",
+        "value": "に しごとを ひろげる よていです。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "expand",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「ひろげる・"
+      },
+      {
+        "type": "ruby",
+        "base": "大",
+        "rt": "おお"
+      },
+      {
+        "type": "text",
+        "value": "きく する」という いみです。はんたいの いみは "
+      },
+      {
+        "type": "text",
+        "value": "shrink",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（ちぢめる・"
+      },
+      {
+        "type": "ruby",
+        "base": "小",
+        "rt": "ちい"
+      },
+      {
+        "type": "text",
+        "value": "さく する）です。"
+      }
+    ]
+  },
+  {
+    "id": "eiken-2-011",
+    "level": "2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "She managed to _____ up with a clever idea to save water.",
+    "choices_en": [
+      "come",
+      "drop",
+      "stay",
+      "run"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "かのじょは "
+      },
+      {
+        "type": "ruby",
+        "base": "水",
+        "rt": "みず"
+      },
+      {
+        "type": "text",
+        "value": "を せつやくする よい "
+      },
+      {
+        "type": "ruby",
+        "base": "考",
+        "rt": "かんが"
+      },
+      {
+        "type": "text",
+        "value": "えを おもいつく ことが できました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "come up with",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「（よい "
+      },
+      {
+        "type": "ruby",
+        "base": "考",
+        "rt": "かんが"
+      },
+      {
+        "type": "text",
+        "value": "えや やり"
+      },
+      {
+        "type": "ruby",
+        "base": "方",
+        "rt": "かた"
+      },
+      {
+        "type": "text",
+        "value": "を）おもいつく」という じゅくごです。"
+      },
+      {
+        "type": "ruby",
+        "base": "新",
+        "rt": "あたら"
+      },
+      {
+        "type": "text",
+        "value": "しい アイデアを "
+      },
+      {
+        "type": "ruby",
+        "base": "出",
+        "rt": "だ"
+      },
+      {
+        "type": "text",
+        "value": "す "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "に よく つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "e3-020",
+    "level": "3",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "Please _____ the window before it rains.",
+    "choices_en": [
+      "close",
+      "open",
+      "paint",
+      "climb"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "雨",
+        "rt": "あめ"
+      },
+      {
+        "type": "text",
+        "value": "が ふる "
+      },
+      {
+        "type": "ruby",
+        "base": "前",
+        "rt": "まえ"
+      },
+      {
+        "type": "text",
+        "value": "に、まどを しめて ください。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "close",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「しめる・とじる」という いみです。はんたいの いみは "
+      },
+      {
+        "type": "text",
+        "value": "open",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（あける）です。"
+      }
+    ]
+  },
+  {
+    "id": "e3-021",
+    "level": "3",
+    "pos": "verb",
+    "kanji_grade_max": 1,
+    "question_en": "I usually _____ my homework right after dinner.",
+    "choices_en": [
+      "fly",
+      "finish",
+      "sleep",
+      "jump"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "わたしは いつも、よるごはんの すぐ あとに しゅくだいを おわらせます。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "finish",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「おえる・おわる」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "finish my homework",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " で「しゅくだいを おえる」と いいます。"
+      }
+    ]
+  },
+  {
+    "id": "e3-022",
+    "level": "3",
+    "pos": "adjective",
+    "kanji_grade_max": 2,
+    "question_en": "This suitcase is too _____ for me to carry alone.",
+    "choices_en": [
+      "noisy",
+      "short",
+      "heavy",
+      "cheap"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "この スーツケースは おもすぎて、わたし "
+      },
+      {
+        "type": "ruby",
+        "base": "一人",
+        "rt": "ひとり"
+      },
+      {
+        "type": "text",
+        "value": "では はこべません。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "heavy",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「おもい」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "too heavy to carry",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " で「おもすぎて はこべない」になります。"
+      }
+    ]
+  },
+  {
+    "id": "e3-023",
+    "level": "3",
+    "pos": "noun",
+    "kanji_grade_max": 2,
+    "question_en": "Don't forget to write your _____ on the postcard.",
+    "choices_en": [
+      "weather",
+      "color",
+      "music",
+      "address"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "はがきに あなたの じゅうしょを "
+      },
+      {
+        "type": "ruby",
+        "base": "書",
+        "rt": "か"
+      },
+      {
+        "type": "text",
+        "value": "くのを わすれないで ください。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "address",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「じゅうしょ」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "write your address",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " で「じゅうしょを "
+      },
+      {
+        "type": "ruby",
+        "base": "書",
+        "rt": "か"
+      },
+      {
+        "type": "text",
+        "value": "く」と いいます。"
+      }
+    ]
+  },
+  {
+    "id": "e3-024",
+    "level": "3",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "We will _____ at Kyoto Station at three o'clock.",
+    "choices_en": [
+      "arrive",
+      "cook",
+      "laugh",
+      "swim"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "わたしたちは "
+      },
+      {
+        "type": "ruby",
+        "base": "三時",
+        "rt": "さんじ"
+      },
+      {
+        "type": "text",
+        "value": "に きょうとえきに つきます。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "arrive",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「つく・とうちゃくする」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "arrive at",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " の かたちで よく つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "e3-025",
+    "level": "3",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "Please _____ off the lights when you leave the room.",
+    "choices_en": [
+      "sit",
+      "turn",
+      "run",
+      "read"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "へやを "
+      },
+      {
+        "type": "ruby",
+        "base": "出",
+        "rt": "で"
+      },
+      {
+        "type": "text",
+        "value": "る "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "は、"
+      },
+      {
+        "type": "ruby",
+        "base": "電",
+        "rt": "でん"
+      },
+      {
+        "type": "text",
+        "value": "きを けして ください。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "turn off",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「"
+      },
+      {
+        "type": "ruby",
+        "base": "電",
+        "rt": "でん"
+      },
+      {
+        "type": "text",
+        "value": "きや テレビを けす」という じゅくごです。はんたいは "
+      },
+      {
+        "type": "text",
+        "value": "turn on",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（つける）です。"
+      }
+    ]
+  },
+  {
+    "id": "e3-026",
+    "level": "3",
+    "pos": "adverb",
+    "kanji_grade_max": 2,
+    "question_en": "She opened the gift _____ because she did not want to break it.",
+    "choices_en": [
+      "loudly",
+      "already",
+      "carefully",
+      "never"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "かのじょは こわしたく なかったので、プレゼントを "
+      },
+      {
+        "type": "ruby",
+        "base": "気",
+        "rt": "き"
+      },
+      {
+        "type": "text",
+        "value": "を つけて あけました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "carefully",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「"
+      },
+      {
+        "type": "ruby",
+        "base": "気",
+        "rt": "き"
+      },
+      {
+        "type": "text",
+        "value": "を つけて・ていねいに」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "careful",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " に "
+      },
+      {
+        "type": "text",
+        "value": "-ly",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " が ついた かたちです。"
+      }
+    ]
+  },
+  {
+    "id": "e3-027",
+    "level": "3",
+    "pos": "noun",
+    "kanji_grade_max": 2,
+    "question_en": "My brother is a good _____. He can make delicious pasta.",
+    "choices_en": [
+      "river",
+      "desk",
+      "bridge",
+      "cook"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "兄",
+        "rt": "あに"
+      },
+      {
+        "type": "text",
+        "value": "は りょうりが じょうずな "
+      },
+      {
+        "type": "ruby",
+        "base": "人",
+        "rt": "ひと"
+      },
+      {
+        "type": "text",
+        "value": "です。おいしい パスタを "
+      },
+      {
+        "type": "ruby",
+        "base": "作",
+        "rt": "つく"
+      },
+      {
+        "type": "text",
+        "value": "れます。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "cook",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「りょうりする」の ほかに、「りょうりする "
+      },
+      {
+        "type": "ruby",
+        "base": "人",
+        "rt": "ひと"
+      },
+      {
+        "type": "text",
+        "value": "・コックさん」という いみも あります。"
+      }
+    ]
+  },
+  {
+    "id": "e3-028",
+    "level": "3",
+    "pos": "adjective",
+    "kanji_grade_max": 2,
+    "question_en": "It is very _____ in this library, so I can study well.",
+    "choices_en": [
+      "quiet",
+      "sweet",
+      "dirty",
+      "hungry"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "この としょかんは とても しずかなので、よく べんきょう できます。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "quiet",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「しずか」という いみです。はんたいの いみは "
+      },
+      {
+        "type": "text",
+        "value": "noisy",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（うるさい）です。"
+      }
+    ]
+  },
+  {
+    "id": "e3-029",
+    "level": "3",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "I need to _____ for my lost wallet in my bag.",
+    "choices_en": [
+      "ask",
+      "look",
+      "eat",
+      "sing"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "かばんの "
+      },
+      {
+        "type": "ruby",
+        "base": "中",
+        "rt": "なか"
+      },
+      {
+        "type": "text",
+        "value": "で、なくした さいふを さがす ひつようが あります。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "look for",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「〜を さがす」という じゅくごです。"
+      },
+      {
+        "type": "text",
+        "value": "look at",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（"
+      },
+      {
+        "type": "ruby",
+        "base": "見",
+        "rt": "み"
+      },
+      {
+        "type": "text",
+        "value": "る）と まぎらわしいので "
+      },
+      {
+        "type": "ruby",
+        "base": "気",
+        "rt": "き"
+      },
+      {
+        "type": "text",
+        "value": "をつけましょう。"
+      }
+    ]
+  },
+  {
+    "id": "e3-030",
+    "level": "3",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "Could you _____ your camera to the school trip tomorrow?",
+    "choices_en": [
+      "sleep",
+      "laugh",
+      "bring",
+      "swim"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "あしたの えんそくに、カメラを もって "
+      },
+      {
+        "type": "ruby",
+        "base": "来",
+        "rt": "き"
+      },
+      {
+        "type": "text",
+        "value": "て くれませんか。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "bring",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「もって "
+      },
+      {
+        "type": "ruby",
+        "base": "来",
+        "rt": "く"
+      },
+      {
+        "type": "text",
+        "value": "る」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "school trip",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「えんそく・しゅうがくりょこう」です。"
+      }
+    ]
+  },
+  {
+    "id": "e3-031",
+    "level": "3",
+    "pos": "adjective",
+    "kanji_grade_max": 2,
+    "question_en": "My desk is very _____, so I cannot find my eraser.",
+    "choices_en": [
+      "sunny",
+      "fresh",
+      "young",
+      "messy"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "わたしの つくえは とても ちらかって いるので、けしゴムが "
+      },
+      {
+        "type": "ruby",
+        "base": "見",
+        "rt": "み"
+      },
+      {
+        "type": "text",
+        "value": "つかりません。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "messy",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「ちらかって いる」という いみです。はんたいの いみは "
+      },
+      {
+        "type": "text",
+        "value": "tidy",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " や "
+      },
+      {
+        "type": "text",
+        "value": "clean",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " です。"
+      }
+    ]
+  },
+  {
+    "id": "e3-032",
+    "level": "3",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "I always _____ my umbrella on rainy days.",
+    "choices_en": [
+      "carry",
+      "sing",
+      "teach",
+      "spend"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "わたしは "
+      },
+      {
+        "type": "ruby",
+        "base": "雨",
+        "rt": "あめ"
+      },
+      {
+        "type": "text",
+        "value": "の "
+      },
+      {
+        "type": "ruby",
+        "base": "日",
+        "rt": "ひ"
+      },
+      {
+        "type": "text",
+        "value": "には、いつも かさを もちあるきます。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "carry",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「はこぶ・もちあるく」という いみです。かばんや "
+      },
+      {
+        "type": "ruby",
+        "base": "本",
+        "rt": "ほん"
+      },
+      {
+        "type": "text",
+        "value": "を もって "
+      },
+      {
+        "type": "ruby",
+        "base": "歩",
+        "rt": "ある"
+      },
+      {
+        "type": "text",
+        "value": "く "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "に つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "e3-033",
+    "level": "3",
+    "pos": "noun",
+    "kanji_grade_max": 2,
+    "question_en": "I bought a new _____ for my father's birthday.",
+    "choices_en": [
+      "cloud",
+      "present",
+      "river",
+      "noise"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "わたしは "
+      },
+      {
+        "type": "ruby",
+        "base": "父",
+        "rt": "ちち"
+      },
+      {
+        "type": "text",
+        "value": "の たんじょうびに、"
+      },
+      {
+        "type": "ruby",
+        "base": "新",
+        "rt": "あたら"
+      },
+      {
+        "type": "text",
+        "value": "しい プレゼントを "
+      },
+      {
+        "type": "ruby",
+        "base": "買",
+        "rt": "か"
+      },
+      {
+        "type": "text",
+        "value": "いました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "present",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「おくりもの・プレゼント」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "gift",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " と ほぼ "
+      },
+      {
+        "type": "ruby",
+        "base": "同",
+        "rt": "おな"
+      },
+      {
+        "type": "text",
+        "value": "じ いみです。"
+      }
+    ]
+  },
+  {
+    "id": "e3-034",
+    "level": "3",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "Please _____ up your toys before dinner.",
+    "choices_en": [
+      "grow",
+      "wake",
+      "pick",
+      "stand"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "よるごはんの "
+      },
+      {
+        "type": "ruby",
+        "base": "前",
+        "rt": "まえ"
+      },
+      {
+        "type": "text",
+        "value": "に、おもちゃを ひろって かたづけて ください。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "pick up",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「ひろう・もちあげる」という じゅくごです。"
+      },
+      {
+        "type": "ruby",
+        "base": "車",
+        "rt": "くるま"
+      },
+      {
+        "type": "text",
+        "value": "で "
+      },
+      {
+        "type": "ruby",
+        "base": "人",
+        "rt": "ひと"
+      },
+      {
+        "type": "text",
+        "value": "を むかえに "
+      },
+      {
+        "type": "ruby",
+        "base": "行",
+        "rt": "い"
+      },
+      {
+        "type": "text",
+        "value": "く いみも あります。"
+      }
+    ]
+  },
+  {
+    "id": "e3-035",
+    "level": "3",
+    "pos": "verb",
+    "kanji_grade_max": 1,
+    "question_en": "Let's _____ the museum together this Saturday.",
+    "choices_en": [
+      "eat",
+      "run",
+      "buy",
+      "visit"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "こんしゅうの どようびに、いっしょに はくぶつかんを おとずれましょう。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "visit",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「おとずれる・たずねる」という いみです。"
+      },
+      {
+        "type": "ruby",
+        "base": "人",
+        "rt": "ひと"
+      },
+      {
+        "type": "text",
+        "value": "や まちに あそびに "
+      },
+      {
+        "type": "text",
+        "value": "いく ときにも つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "e3-036",
+    "level": "3",
+    "pos": "adverb",
+    "kanji_grade_max": 2,
+    "question_en": "He ran _____ to catch the morning train.",
+    "choices_en": [
+      "quickly",
+      "never",
+      "hardly",
+      "softly"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "かれは "
+      },
+      {
+        "type": "ruby",
+        "base": "朝",
+        "rt": "あさ"
+      },
+      {
+        "type": "text",
+        "value": "の "
+      },
+      {
+        "type": "ruby",
+        "base": "電車",
+        "rt": "でんしゃ"
+      },
+      {
+        "type": "text",
+        "value": "に まにあうよう、"
+      },
+      {
+        "type": "ruby",
+        "base": "早",
+        "rt": "はや"
+      },
+      {
+        "type": "text",
+        "value": "く "
+      },
+      {
+        "type": "ruby",
+        "base": "走",
+        "rt": "はし"
+      },
+      {
+        "type": "text",
+        "value": "りました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "quickly",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「すばやく・"
+      },
+      {
+        "type": "ruby",
+        "base": "早",
+        "rt": "はや"
+      },
+      {
+        "type": "text",
+        "value": "く」という いみです。はんたいの いみは "
+      },
+      {
+        "type": "text",
+        "value": "slowly",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（ゆっくりと）です。"
+      }
+    ]
+  },
+  {
+    "id": "e3-037",
+    "level": "3",
+    "pos": "adjective",
+    "kanji_grade_max": 2,
+    "question_en": "This dictionary is very _____ for learning new words.",
+    "choices_en": [
+      "angry",
+      "useful",
+      "dark",
+      "cold"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "この じしょは、"
+      },
+      {
+        "type": "ruby",
+        "base": "新",
+        "rt": "あたら"
+      },
+      {
+        "type": "text",
+        "value": "しい ことばを おぼえるのに とても やくにたちます。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "useful",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「やくにたつ・べんり」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "useful for",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " の かたちで よく つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "e3-038",
+    "level": "3",
+    "pos": "noun",
+    "kanji_grade_max": 2,
+    "question_en": "What is your favorite _____? I like autumn best.",
+    "choices_en": [
+      "corner",
+      "mirror",
+      "season",
+      "pocket"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "あなたの いちばん すきな きせつは なんですか。わたしは "
+      },
+      {
+        "type": "ruby",
+        "base": "秋",
+        "rt": "あき"
+      },
+      {
+        "type": "text",
+        "value": "が いちばん すきです。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "season",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「きせつ」という いみです。"
+      },
+      {
+        "type": "ruby",
+        "base": "春",
+        "rt": "はる"
+      },
+      {
+        "type": "text",
+        "value": "・"
+      },
+      {
+        "type": "ruby",
+        "base": "夏",
+        "rt": "なつ"
+      },
+      {
+        "type": "text",
+        "value": "・"
+      },
+      {
+        "type": "ruby",
+        "base": "秋",
+        "rt": "あき"
+      },
+      {
+        "type": "text",
+        "value": "・"
+      },
+      {
+        "type": "ruby",
+        "base": "冬",
+        "rt": "ふゆ"
+      },
+      {
+        "type": "text",
+        "value": "が 4つの きせつです。"
+      }
+    ]
+  },
+  {
+    "id": "ep2-015",
+    "level": "pre2",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "She worked hard to _____ the first prize in the speech contest.",
+    "choices_en": [
+      "drop",
+      "hide",
+      "win",
+      "lend"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "かのじょは スピーチたいかいで "
+      },
+      {
+        "type": "ruby",
+        "base": "一番",
+        "rt": "いちばん"
+      },
+      {
+        "type": "text",
+        "value": "の しょうを とるために がんばりました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "win",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「かつ・しょうを とる」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "win the first prize",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " で「いっとうしょうを とる」になります。"
+      }
+    ]
+  },
+  {
+    "id": "ep2-016",
+    "level": "pre2",
+    "pos": "adjective",
+    "kanji_grade_max": 2,
+    "question_en": "It is _____ to talk loudly on the train in Japan.",
+    "choices_en": [
+      "proud",
+      "empty",
+      "bright",
+      "impolite"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "日本",
+        "rt": "にほん"
+      },
+      {
+        "type": "text",
+        "value": "の "
+      },
+      {
+        "type": "ruby",
+        "base": "電車",
+        "rt": "でんしゃ"
+      },
+      {
+        "type": "text",
+        "value": "で "
+      },
+      {
+        "type": "ruby",
+        "base": "大",
+        "rt": "おお"
+      },
+      {
+        "type": "text",
+        "value": "きな "
+      },
+      {
+        "type": "ruby",
+        "base": "声",
+        "rt": "こえ"
+      },
+      {
+        "type": "text",
+        "value": "で "
+      },
+      {
+        "type": "ruby",
+        "base": "話",
+        "rt": "はな"
+      },
+      {
+        "type": "text",
+        "value": "すのは しつれいです。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "impolite",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「しつれい・れいぎが ない」という いみです。はんたいは "
+      },
+      {
+        "type": "text",
+        "value": "polite",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（ていねい）です。"
+      }
+    ]
+  },
+  {
+    "id": "ep2-017",
+    "level": "pre2",
+    "pos": "noun",
+    "kanji_grade_max": 2,
+    "question_en": "Could you give me some _____ on how to learn vocabulary?",
+    "choices_en": [
+      "advice",
+      "ticket",
+      "shadow",
+      "basket"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "たんごの おぼえ"
+      },
+      {
+        "type": "ruby",
+        "base": "方",
+        "rt": "かた"
+      },
+      {
+        "type": "text",
+        "value": "に ついて、アドバイスを いただけませんか。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "advice",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「じょげん・アドバイス」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "some advice",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " の ように "
+      },
+      {
+        "type": "ruby",
+        "base": "数",
+        "rt": "かぞ"
+      },
+      {
+        "type": "text",
+        "value": "えない めいしで つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "ep2-018",
+    "level": "pre2",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "He promised to _____ the broken chair before Sunday.",
+    "choices_en": [
+      "boil",
+      "repair",
+      "shout",
+      "melt"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "かれは にちようび までに、こわれた いすを なおすと やくそくしました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "repair",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「こわれた ものを なおす」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "fix",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " と ほぼ "
+      },
+      {
+        "type": "ruby",
+        "base": "同",
+        "rt": "おな"
+      },
+      {
+        "type": "text",
+        "value": "じ いみです。"
+      }
+    ]
+  },
+  {
+    "id": "e3-039",
+    "level": "3",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "Could you _____ me your pencil for a minute?",
+    "choices_en": [
+      "lend",
+      "sing",
+      "swim",
+      "dance"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "少",
+        "rt": "すこ"
+      },
+      {
+        "type": "text",
+        "value": "しの "
+      },
+      {
+        "type": "ruby",
+        "base": "間",
+        "rt": "あいだ"
+      },
+      {
+        "type": "text",
+        "value": "、あなたの えんぴつを かして くれませんか。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "lend",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「かす」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "borrow",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（かりる）と ペアで おぼえましょう。"
+      }
+    ]
+  },
+  {
+    "id": "e3-040",
+    "level": "3",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "I want to _____ a new bicycle next month.",
+    "choices_en": [
+      "fly",
+      "buy",
+      "laugh",
+      "sleep"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "わたしは らいげつ、"
+      },
+      {
+        "type": "ruby",
+        "base": "新",
+        "rt": "あたら"
+      },
+      {
+        "type": "text",
+        "value": "しい じてんしゃを "
+      },
+      {
+        "type": "ruby",
+        "base": "買",
+        "rt": "か"
+      },
+      {
+        "type": "text",
+        "value": "いたいと "
+      },
+      {
+        "type": "ruby",
+        "base": "思",
+        "rt": "おも"
+      },
+      {
+        "type": "text",
+        "value": "って います。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "buy",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「"
+      },
+      {
+        "type": "ruby",
+        "base": "買",
+        "rt": "か"
+      },
+      {
+        "type": "text",
+        "value": "う」という いみです。はんたいの いみは "
+      },
+      {
+        "type": "text",
+        "value": "sell",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（"
+      },
+      {
+        "type": "ruby",
+        "base": "売",
+        "rt": "う"
+      },
+      {
+        "type": "text",
+        "value": "る）です。"
+      }
+    ]
+  },
+  {
+    "id": "e3-041",
+    "level": "3",
+    "pos": "adjective",
+    "kanji_grade_max": 2,
+    "question_en": "Be careful! The stairs are very _____ after the rain.",
+    "choices_en": [
+      "hungry",
+      "polite",
+      "slippery",
+      "funny"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "気",
+        "rt": "き"
+      },
+      {
+        "type": "text",
+        "value": "を つけて ください。"
+      },
+      {
+        "type": "ruby",
+        "base": "雨",
+        "rt": "あめ"
+      },
+      {
+        "type": "text",
+        "value": "の "
+      },
+      {
+        "type": "ruby",
+        "base": "後",
+        "rt": "あと"
+      },
+      {
+        "type": "text",
+        "value": "は、かいだんが とても すべりやすいです。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "slippery",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「すべりやすい」という いみです。"
+      },
+      {
+        "type": "ruby",
+        "base": "雨",
+        "rt": "あめ"
+      },
+      {
+        "type": "text",
+        "value": "や "
+      },
+      {
+        "type": "ruby",
+        "base": "雪",
+        "rt": "ゆき"
+      },
+      {
+        "type": "text",
+        "value": "の "
+      },
+      {
+        "type": "ruby",
+        "base": "道",
+        "rt": "みち"
+      },
+      {
+        "type": "text",
+        "value": "にも つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "e3-042",
+    "level": "3",
+    "pos": "noun",
+    "kanji_grade_max": 2,
+    "question_en": "Please put the milk in the _____ so it stays cold.",
+    "choices_en": [
+      "blanket",
+      "drawer",
+      "envelope",
+      "fridge"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "つめたさを たもつため、ぎゅうにゅうを れいぞうこに いれて ください。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "fridge",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「れいぞうこ」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "refrigerator",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " を みじかく した ことばです。"
+      }
+    ]
+  },
+  {
+    "id": "e3-043",
+    "level": "3",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "He can _____ three languages: Japanese, English, and Spanish.",
+    "choices_en": [
+      "speak",
+      "build",
+      "climb",
+      "catch"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "かれは "
+      },
+      {
+        "type": "ruby",
+        "base": "日本語",
+        "rt": "にほんご"
+      },
+      {
+        "type": "text",
+        "value": "・えい"
+      },
+      {
+        "type": "ruby",
+        "base": "語",
+        "rt": "ご"
+      },
+      {
+        "type": "text",
+        "value": "・スペイン"
+      },
+      {
+        "type": "ruby",
+        "base": "語",
+        "rt": "ご"
+      },
+      {
+        "type": "text",
+        "value": "の みっつの ことばを "
+      },
+      {
+        "type": "ruby",
+        "base": "話",
+        "rt": "はな"
+      },
+      {
+        "type": "text",
+        "value": "せます。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "speak",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「（ことばを）"
+      },
+      {
+        "type": "ruby",
+        "base": "話",
+        "rt": "はな"
+      },
+      {
+        "type": "text",
+        "value": "す」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "speak English",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " の ように "
+      },
+      {
+        "type": "ruby",
+        "base": "国",
+        "rt": "くに"
+      },
+      {
+        "type": "text",
+        "value": "の ことばと つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "e3-044",
+    "level": "3",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "Let's _____ off the bus at the next stop near the zoo.",
+    "choices_en": [
+      "sit",
+      "get",
+      "cry",
+      "run"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "どうぶつえんの "
+      },
+      {
+        "type": "ruby",
+        "base": "近",
+        "rt": "ちか"
+      },
+      {
+        "type": "text",
+        "value": "くの つぎの ていりゅうじょで、バスを おりましょう。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "get off",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「バスや "
+      },
+      {
+        "type": "ruby",
+        "base": "電車",
+        "rt": "でんしゃ"
+      },
+      {
+        "type": "text",
+        "value": "から おりる」という じゅくごです。はんたいは "
+      },
+      {
+        "type": "text",
+        "value": "get on",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（のる）です。"
+      }
+    ]
+  },
+  {
+    "id": "e3-045",
+    "level": "3",
+    "pos": "adverb",
+    "kanji_grade_max": 2,
+    "question_en": "We should leave now because the store closes _____.",
+    "choices_en": [
+      "loudly",
+      "kindly",
+      "soon",
+      "yesterday"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "お"
+      },
+      {
+        "type": "ruby",
+        "base": "店",
+        "rt": "みせ"
+      },
+      {
+        "type": "text",
+        "value": "が もうすぐ しまるので、"
+      },
+      {
+        "type": "ruby",
+        "base": "今",
+        "rt": "いま"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "ruby",
+        "base": "出",
+        "rt": "で"
+      },
+      {
+        "type": "text",
+        "value": "る べきです。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "soon",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「もうすぐ・すぐに」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "See you soon!",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「また すぐに "
+      },
+      {
+        "type": "ruby",
+        "base": "会",
+        "rt": "あ"
+      },
+      {
+        "type": "text",
+        "value": "おうね！」です。"
+      }
+    ]
+  },
+  {
+    "id": "e3-046",
+    "level": "3",
+    "pos": "noun",
+    "kanji_grade_max": 2,
+    "question_en": "Don't forget to bring your _____ to take notes in class.",
+    "choices_en": [
+      "umbrella",
+      "sandwich",
+      "bicycle",
+      "notebook"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "じゅぎょうで メモを とるために、ノートを もって "
+      },
+      {
+        "type": "ruby",
+        "base": "来",
+        "rt": "く"
+      },
+      {
+        "type": "text",
+        "value": "るのを わすれないで ください。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "notebook",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「ノート・ちょうめん」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "take notes",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「メモを とる」です。"
+      }
+    ]
+  },
+  {
+    "id": "e3-047",
+    "level": "3",
+    "pos": "adjective",
+    "kanji_grade_max": 2,
+    "question_en": "My grandmother is very _____. She always helps her neighbors.",
+    "choices_en": [
+      "kind",
+      "tall",
+      "sour",
+      "empty"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "おばあちゃんは とても やさしいです。いつも きんじょの "
+      },
+      {
+        "type": "ruby",
+        "base": "人",
+        "rt": "ひと"
+      },
+      {
+        "type": "text",
+        "value": "を てつだって います。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "kind",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「しんせつ・やさしい」という いみです。"
+      },
+      {
+        "type": "ruby",
+        "base": "人",
+        "rt": "ひと"
+      },
+      {
+        "type": "text",
+        "value": "に やさしい ことを するときに つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "e3-048",
+    "level": "3",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "Did you _____ your favorite song at the school festival?",
+    "choices_en": [
+      "kick",
+      "choose",
+      "boil",
+      "fold"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "学校",
+        "rt": "がっこう"
+      },
+      {
+        "type": "text",
+        "value": "の おまつりで、いちばん すきな "
+      },
+      {
+        "type": "ruby",
+        "base": "歌",
+        "rt": "うた"
+      },
+      {
+        "type": "text",
+        "value": "を えらびましたか。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "choose",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「えらぶ」という いみです。いくつかの "
+      },
+      {
+        "type": "ruby",
+        "base": "中",
+        "rt": "なか"
+      },
+      {
+        "type": "text",
+        "value": "から ひとつを きめる "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "に つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "e3-049",
+    "level": "3",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "I usually _____ up at six thirty on weekdays.",
+    "choices_en": [
+      "eat",
+      "read",
+      "wake",
+      "jump"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "わたしは いつも、へいじつは "
+      },
+      {
+        "type": "ruby",
+        "base": "六時半",
+        "rt": "ろくじはん"
+      },
+      {
+        "type": "text",
+        "value": "に おきます。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "wake up",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「"
+      },
+      {
+        "type": "ruby",
+        "base": "目",
+        "rt": "め"
+      },
+      {
+        "type": "text",
+        "value": "が さめる・おきる」という じゅくごです。"
+      },
+      {
+        "type": "text",
+        "value": "get up",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " と よく にた いみです。"
+      }
+    ]
+  },
+  {
+    "id": "e3-050",
+    "level": "3",
+    "pos": "noun",
+    "kanji_grade_max": 2,
+    "question_en": "Look at that dark _____ in the sky. It might rain soon.",
+    "choices_en": [
+      "plate",
+      "spoon",
+      "glove",
+      "cloud"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "空",
+        "rt": "そら"
+      },
+      {
+        "type": "text",
+        "value": "の あの "
+      },
+      {
+        "type": "ruby",
+        "base": "黒",
+        "rt": "くろ"
+      },
+      {
+        "type": "text",
+        "value": "い "
+      },
+      {
+        "type": "ruby",
+        "base": "雲",
+        "rt": "くも"
+      },
+      {
+        "type": "text",
+        "value": "を "
+      },
+      {
+        "type": "ruby",
+        "base": "見",
+        "rt": "み"
+      },
+      {
+        "type": "text",
+        "value": "て ください。もうすぐ "
+      },
+      {
+        "type": "ruby",
+        "base": "雨",
+        "rt": "あめ"
+      },
+      {
+        "type": "text",
+        "value": "が ふるかもしれません。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "cloud",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「"
+      },
+      {
+        "type": "ruby",
+        "base": "雲",
+        "rt": "くも"
+      },
+      {
+        "type": "text",
+        "value": "」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "cloudy",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「くもり」に なります。"
+      }
+    ]
+  },
+  {
+    "id": "e3-051",
+    "level": "3",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "Please _____ to the teacher carefully during the lesson.",
+    "choices_en": [
+      "listen",
+      "swim",
+      "throw",
+      "ride"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "じゅぎょうの "
+      },
+      {
+        "type": "ruby",
+        "base": "間",
+        "rt": "あいだ"
+      },
+      {
+        "type": "text",
+        "value": "、せんせいの "
+      },
+      {
+        "type": "ruby",
+        "base": "話",
+        "rt": "はなし"
+      },
+      {
+        "type": "text",
+        "value": "を よく "
+      },
+      {
+        "type": "ruby",
+        "base": "聞",
+        "rt": "き"
+      },
+      {
+        "type": "text",
+        "value": "いて ください。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "listen",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「"
+      },
+      {
+        "type": "ruby",
+        "base": "耳",
+        "rt": "みみ"
+      },
+      {
+        "type": "text",
+        "value": "を かたむけて "
+      },
+      {
+        "type": "ruby",
+        "base": "聞",
+        "rt": "き"
+      },
+      {
+        "type": "text",
+        "value": "く」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "listen to",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " の かたちで つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "e3-052",
+    "level": "3",
+    "pos": "adjective",
+    "kanji_grade_max": 2,
+    "question_en": "This puzzle is so _____ that even my little sister can solve it.",
+    "choices_en": [
+      "noisy",
+      "simple",
+      "thirsty",
+      "narrow"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "この パズルは とても かんたんなので、"
+      },
+      {
+        "type": "ruby",
+        "base": "妹",
+        "rt": "いもうと"
+      },
+      {
+        "type": "text",
+        "value": "でさえ とくことが できます。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "simple",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「かんたん・わかりやすい」という いみです。しくみが かんたんな "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "にも つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "e3-053",
+    "level": "3",
+    "pos": "adverb",
+    "kanji_grade_max": 2,
+    "question_en": "She reads English books _____ every day before bedtime.",
+    "choices_en": [
+      "angrily",
+      "badly",
+      "almost",
+      "sadly"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "かのじょは ほぼ "
+      },
+      {
+        "type": "ruby",
+        "base": "毎日",
+        "rt": "まいにち"
+      },
+      {
+        "type": "text",
+        "value": "、ねる "
+      },
+      {
+        "type": "ruby",
+        "base": "前",
+        "rt": "まえ"
+      },
+      {
+        "type": "text",
+        "value": "に えい"
+      },
+      {
+        "type": "ruby",
+        "base": "語",
+        "rt": "ご"
+      },
+      {
+        "type": "text",
+        "value": "の "
+      },
+      {
+        "type": "ruby",
+        "base": "本",
+        "rt": "ほん"
+      },
+      {
+        "type": "text",
+        "value": "を "
+      },
+      {
+        "type": "ruby",
+        "base": "読",
+        "rt": "よ"
+      },
+      {
+        "type": "text",
+        "value": "みます。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "almost",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「ほとんど・ほぼ」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "almost every day",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " で「ほぼ "
+      },
+      {
+        "type": "ruby",
+        "base": "毎日",
+        "rt": "まいにち"
+      },
+      {
+        "type": "text",
+        "value": "」に なります。"
+      }
+    ]
+  },
+  {
+    "id": "e3-054",
+    "level": "3",
+    "pos": "noun",
+    "kanji_grade_max": 2,
+    "question_en": "I went to the _____ to buy some bread and apples.",
+    "choices_en": [
+      "stadium",
+      "airport",
+      "theater",
+      "bakery"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "わたしは パンと りんごを "
+      },
+      {
+        "type": "ruby",
+        "base": "買",
+        "rt": "か"
+      },
+      {
+        "type": "text",
+        "value": "うために、パンやさんに "
+      },
+      {
+        "type": "ruby",
+        "base": "行",
+        "rt": "い"
+      },
+      {
+        "type": "text",
+        "value": "きました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "bakery",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「パンやさん」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "bake",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（パンなどを やく）から きています。"
+      }
+    ]
+  },
+  {
+    "id": "e3-055",
+    "level": "3",
+    "pos": "verb",
+    "kanji_grade_max": 1,
+    "question_en": "Remember to _____ your name at the top of the test paper.",
+    "choices_en": [
+      "write",
+      "bark",
+      "jump",
+      "melt"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "テストの かみの "
+      },
+      {
+        "type": "ruby",
+        "base": "上",
+        "rt": "うえ"
+      },
+      {
+        "type": "text",
+        "value": "に、あなたの なまえを かくのを わすれないで ください。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "write",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「（"
+      },
+      {
+        "type": "ruby",
+        "base": "字",
+        "rt": "じ"
+      },
+      {
+        "type": "text",
+        "value": "を）かく」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "write your name",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " で「なまえを かく」です。"
+      }
+    ]
+  },
+  {
+    "id": "e3-056",
+    "level": "3",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "I stayed home because I had a bad _____ yesterday.",
+    "choices_en": [
+      "dream",
+      "cold",
+      "desk",
+      "lake"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "きのう ひどい かぜを ひいたので、"
+      },
+      {
+        "type": "ruby",
+        "base": "家",
+        "rt": "いえ"
+      },
+      {
+        "type": "text",
+        "value": "に いました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "have a cold",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「かぜを ひいて いる」という じゅくごです。"
+      },
+      {
+        "type": "text",
+        "value": "cold",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「さむい」の ほかに「かぜ」という いみも あります。"
+      }
+    ]
+  },
+  {
+    "id": "e3-057",
+    "level": "3",
+    "pos": "adjective",
+    "kanji_grade_max": 2,
+    "question_en": "The bakery smells wonderful because the bread is _____.",
+    "choices_en": [
+      "tiny",
+      "lazy",
+      "fresh",
+      "loud"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "パンが やきたてで しんせんなので、パンやさんは とても よい においが します。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "fresh",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「しんせん・やきたて・できたて」という いみです。"
+      },
+      {
+        "type": "ruby",
+        "base": "魚",
+        "rt": "さかな"
+      },
+      {
+        "type": "text",
+        "value": "や やさい、"
+      },
+      {
+        "type": "ruby",
+        "base": "空気",
+        "rt": "くうき"
+      },
+      {
+        "type": "text",
+        "value": "などにも つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "ep2-019",
+    "level": "pre2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "Students must _____ in their reports by Monday morning.",
+    "choices_en": [
+      "get",
+      "fall",
+      "wake",
+      "hand"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "せいとは "
+      },
+      {
+        "type": "ruby",
+        "base": "月曜日",
+        "rt": "げつようび"
+      },
+      {
+        "type": "text",
+        "value": "の "
+      },
+      {
+        "type": "ruby",
+        "base": "朝",
+        "rt": "あさ"
+      },
+      {
+        "type": "text",
+        "value": "までに、レポートを "
+      },
+      {
+        "type": "ruby",
+        "base": "出",
+        "rt": "だ"
+      },
+      {
+        "type": "text",
+        "value": "さなければ なりません。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "hand in",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「しゅくだいや レポートを "
+      },
+      {
+        "type": "ruby",
+        "base": "出",
+        "rt": "だ"
+      },
+      {
+        "type": "text",
+        "value": "す」という じゅくごです。"
+      },
+      {
+        "type": "text",
+        "value": "submit",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " と "
+      },
+      {
+        "type": "ruby",
+        "base": "同",
+        "rt": "おな"
+      },
+      {
+        "type": "text",
+        "value": "じ いみです。"
+      }
+    ]
+  },
+  {
+    "id": "ep2-020",
+    "level": "pre2",
+    "pos": "adverb",
+    "kanji_grade_max": 2,
+    "question_en": "The train was crowded, so we could _____ move inside.",
+    "choices_en": [
+      "hardly",
+      "always",
+      "brightly",
+      "warmly"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "電車",
+        "rt": "でんしゃ"
+      },
+      {
+        "type": "text",
+        "value": "が こんでいたので、わたしたちは "
+      },
+      {
+        "type": "ruby",
+        "base": "中",
+        "rt": "なか"
+      },
+      {
+        "type": "text",
+        "value": "で ほとんど うごけませんでした。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "hardly",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「ほとんど 〜ない」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "hard",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（"
+      },
+      {
+        "type": "ruby",
+        "base": "強",
+        "rt": "つよ"
+      },
+      {
+        "type": "text",
+        "value": "く・かたい）と いみが ちがうので "
+      },
+      {
+        "type": "ruby",
+        "base": "気",
+        "rt": "き"
+      },
+      {
+        "type": "text",
+        "value": "をつけましょう。"
+      }
+    ]
+  },
+  {
+    "id": "ep2-021",
+    "level": "pre2",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "Parents often _____ their children to try new sports.",
+    "choices_en": [
+      "spill",
+      "encourage",
+      "fold",
+      "chew"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "親",
+        "rt": "おや"
+      },
+      {
+        "type": "text",
+        "value": "は よく、"
+      },
+      {
+        "type": "ruby",
+        "base": "子",
+        "rt": "こ"
+      },
+      {
+        "type": "text",
+        "value": "どもたちに "
+      },
+      {
+        "type": "ruby",
+        "base": "新",
+        "rt": "あたら"
+      },
+      {
+        "type": "text",
+        "value": "しい スポーツを やってみるよう はげまします。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "encourage",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「はげます・おうえんする」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "encourage A to do",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " の かたちで よく つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "ep2-022",
+    "level": "pre2",
+    "pos": "noun",
+    "kanji_grade_max": 2,
+    "question_en": "Wearing a mask helps stop the _____ of the flu.",
+    "choices_en": [
+      "flavor",
+      "corner",
+      "spread",
+      "pillow"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "マスクを つけると、インフルエンザが ひろがるのを "
+      },
+      {
+        "type": "ruby",
+        "base": "止",
+        "rt": "と"
+      },
+      {
+        "type": "text",
+        "value": "めるのに やくだちます。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "spread",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「ひろがり・ひろがること」という いみです。びょうきや ニュースが ひろがる "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "に つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "ep2-023",
+    "level": "pre2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "You should _____ down on sugar to stay in good shape.",
+    "choices_en": [
+      "cut",
+      "sit",
+      "lie",
+      "fall"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "体",
+        "rt": "からだ"
+      },
+      {
+        "type": "text",
+        "value": "を げんきに たもつために、さとうを へらす べきです。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "cut down on",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「〜の りょうを へらす」という じゅくごです。あまいものや "
+      },
+      {
+        "type": "ruby",
+        "base": "買",
+        "rt": "か"
+      },
+      {
+        "type": "text",
+        "value": "いものを へらす "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "にも つかえます。"
+      }
+    ]
+  },
+  {
+    "id": "ep2-024",
+    "level": "pre2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "Please _____ in this form with your name and phone number.",
+    "choices_en": [
+      "go",
+      "fill",
+      "jump",
+      "stand"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "この かみに なまえと でんわばんごうを "
+      },
+      {
+        "type": "ruby",
+        "base": "書",
+        "rt": "か"
+      },
+      {
+        "type": "text",
+        "value": "きこんで ください。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "fill in",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「（かみなどに）"
+      },
+      {
+        "type": "ruby",
+        "base": "書",
+        "rt": "か"
+      },
+      {
+        "type": "text",
+        "value": "きこむ」という じゅくごです。"
+      },
+      {
+        "type": "text",
+        "value": "fill out",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " も ほぼ "
+      },
+      {
+        "type": "ruby",
+        "base": "同",
+        "rt": "おな"
+      },
+      {
+        "type": "text",
+        "value": "じ いみで つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "ep2-025",
+    "level": "pre2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "Could you _____ me back after the meeting finishes?",
+    "choices_en": [
+      "sing",
+      "grow",
+      "call",
+      "swim"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "話",
+        "rt": "はな"
+      },
+      {
+        "type": "text",
+        "value": "し"
+      },
+      {
+        "type": "ruby",
+        "base": "合",
+        "rt": "あ"
+      },
+      {
+        "type": "text",
+        "value": "いが おわった "
+      },
+      {
+        "type": "ruby",
+        "base": "後",
+        "rt": "あと"
+      },
+      {
+        "type": "text",
+        "value": "で、わたしに でんわを かけなおして くれませんか。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "call ... back",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「でんわを かけなおす」という じゅくごです。"
+      },
+      {
+        "type": "ruby",
+        "base": "後",
+        "rt": "あと"
+      },
+      {
+        "type": "text",
+        "value": "で れんらくして ほしい "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "に よく つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "ep2-026",
+    "level": "pre2",
+    "pos": "expression",
+    "kanji_grade_max": 2,
+    "question_en": "A: Can I use your charger? B: _____, go right ahead.",
+    "choices_en": [
+      "Never",
+      "Slowly",
+      "Hardly",
+      "Sure"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "A",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "：じゅうでんきを つかっても いいですか。"
+      },
+      {
+        "type": "text",
+        "value": "B",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "：もちろん、どうぞ つかって ください。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "Sure",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「いいよ・もちろん」と こころよく オッケーする ときの かいわひょうげんです。"
+      }
+    ]
+  },
+  {
+    "id": "ep2-027",
+    "level": "pre2",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "I need to _____ whether to join the tennis club or the art club.",
+    "choices_en": [
+      "decide",
+      "freeze",
+      "spill",
+      "boil"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "テニスぶと びじゅつぶの どちらに はいるか、きめる ひつようが あります。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "decide",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「きめる」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "whether A or B",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " で「"
+      },
+      {
+        "type": "text",
+        "value": "A",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " か "
+      },
+      {
+        "type": "text",
+        "value": "B",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " か」と なるため、きめる が ぴったりです。"
+      }
+    ]
+  },
+  {
+    "id": "ep2-028",
+    "level": "pre2",
+    "pos": "expression",
+    "kanji_grade_max": 2,
+    "question_en": "A: Thank you so much for your help! B: Don't _____ it.",
+    "choices_en": [
+      "break",
+      "mention",
+      "invent",
+      "cancel"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "A",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "：てつだって くれて ほんとうに ありがとう。"
+      },
+      {
+        "type": "text",
+        "value": "B",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "：どういたしまして。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "Don't mention it.",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「きに しないで・どういたしまして」という かいわひょうげんです。"
+      },
+      {
+        "type": "text",
+        "value": "You're welcome.",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " と おなじ ように つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "e2-012",
+    "level": "2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "After moving abroad, she struggled to _____ in with her new classmates.",
+    "choices_en": [
+      "break",
+      "drop",
+      "fit",
+      "hang"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "外国",
+        "rt": "がいこく"
+      },
+      {
+        "type": "text",
+        "value": "に ひっこした "
+      },
+      {
+        "type": "ruby",
+        "base": "後",
+        "rt": "あと"
+      },
+      {
+        "type": "text",
+        "value": "、かのじょは "
+      },
+      {
+        "type": "ruby",
+        "base": "新",
+        "rt": "あたら"
+      },
+      {
+        "type": "text",
+        "value": "しい クラスメイトと なじむのに くろうしました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "fit in with",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「まわりの "
+      },
+      {
+        "type": "ruby",
+        "base": "人",
+        "rt": "ひと"
+      },
+      {
+        "type": "text",
+        "value": "や グループに なじむ」という じゅくごです。"
+      }
+    ]
+  },
+  {
+    "id": "e2-013",
+    "level": "2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "We need to _____ out how the error happened in the report.",
+    "choices_en": [
+      "blow",
+      "slip",
+      "tear",
+      "figure"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "わたしたちは、レポートの まちがいが どのように おきたかを ときあかす ひつようが あります。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "figure out",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「"
+      },
+      {
+        "type": "ruby",
+        "base": "考",
+        "rt": "かんが"
+      },
+      {
+        "type": "text",
+        "value": "えて わかる・かいけつする」という じゅくごです。"
+      },
+      {
+        "type": "ruby",
+        "base": "前後",
+        "rt": "ぜんご"
+      },
+      {
+        "type": "text",
+        "value": "の ぶんみゃくから "
+      },
+      {
+        "type": "ruby",
+        "base": "答",
+        "rt": "こた"
+      },
+      {
+        "type": "text",
+        "value": "えを みつける "
+      },
+      {
+        "type": "ruby",
+        "base": "時",
+        "rt": "とき"
+      },
+      {
+        "type": "text",
+        "value": "にも つかいます。"
+      }
+    ]
+  },
+  {
+    "id": "e2-014",
+    "level": "2",
+    "pos": "expression",
+    "kanji_grade_max": 2,
+    "question_en": "A: I'm sorry I broke your cup. B: That's all right. It doesn't _____.",
+    "choices_en": [
+      "matter",
+      "repeat",
+      "expand",
+      "borrow"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "A",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "：コップを わってしまって ごめんなさい。"
+      },
+      {
+        "type": "text",
+        "value": "B",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "：だいじょうぶ。きに しないで いいよ。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "It doesn't matter.",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「だいじな ことでは ない・きに しなくて いい」という かいわひょうげんです。"
+      }
+    ]
+  },
+  {
+    "id": "e2-015",
+    "level": "2",
+    "pos": "idiom",
+    "kanji_grade_max": 2,
+    "question_en": "Despite his busy schedule, he managed to _____ up with the latest news.",
+    "choices_en": [
+      "drop",
+      "keep",
+      "bend",
+      "pour"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "いそがしい よていのなかでも、かれは あたらしい ニュースを おいかけつづけました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "keep up with",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「〜に おくれずに ついていく」という じゅくごです。"
+      },
+      {
+        "type": "text",
+        "value": "latest news",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「いちばん "
+      },
+      {
+        "type": "ruby",
+        "base": "新",
+        "rt": "あたら"
+      },
+      {
+        "type": "text",
+        "value": "しい ニュース」です。"
+      }
+    ]
+  },
+  {
+    "id": "e2-016",
+    "level": "2",
+    "pos": "expression",
+    "kanji_grade_max": 2,
+    "question_en": "A: Could I speak to Ms. Sato? B: _____ on a second, please.",
+    "choices_en": [
+      "Fly",
+      "Swim",
+      "Hold",
+      "Melt"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "A",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "：さとうさんに お"
+      },
+      {
+        "type": "ruby",
+        "base": "話",
+        "rt": "はな"
+      },
+      {
+        "type": "text",
+        "value": "し できますか。"
+      },
+      {
+        "type": "text",
+        "value": "B",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "："
+      },
+      {
+        "type": "ruby",
+        "base": "少",
+        "rt": "すこ"
+      },
+      {
+        "type": "text",
+        "value": "し まって くださいね。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "Hold on a second.",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は、でんわや かいわで「"
+      },
+      {
+        "type": "ruby",
+        "base": "少",
+        "rt": "すこ"
+      },
+      {
+        "type": "text",
+        "value": "し まって ください」と "
+      },
+      {
+        "type": "ruby",
+        "base": "言",
+        "rt": "い"
+      },
+      {
+        "type": "text",
+        "value": "う ときの ていばんひょうげんです。"
+      }
+    ]
+  },
+  {
+    "id": "e2-017",
+    "level": "2",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "The store will _____ customers who bring their own shopping bags.",
+    "choices_en": [
+      "accuse",
+      "neglect",
+      "whisper",
+      "reward"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "その "
+      },
+      {
+        "type": "ruby",
+        "base": "店",
+        "rt": "みせ"
+      },
+      {
+        "type": "text",
+        "value": "は、じぶんの ふくろを もって "
+      },
+      {
+        "type": "ruby",
+        "base": "来",
+        "rt": "く"
+      },
+      {
+        "type": "text",
+        "value": "る おきゃくさんに とくてんを あげます。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "reward",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「ごほうびや れいを あたえる」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "neglect",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（ほっておく）と いみが "
+      },
+      {
+        "type": "ruby",
+        "base": "大",
+        "rt": "おお"
+      },
+      {
+        "type": "text",
+        "value": "きく ちがいます。"
+      }
+    ]
+  },
+  {
+    "id": "e2-018",
+    "level": "2",
+    "pos": "noun",
+    "kanji_grade_max": 2,
+    "question_en": "Good communication is a key _____ in successful teamwork.",
+    "choices_en": [
+      "factor",
+      "rumor",
+      "border",
+      "scent"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "よい "
+      },
+      {
+        "type": "ruby",
+        "base": "話",
+        "rt": "はな"
+      },
+      {
+        "type": "text",
+        "value": "し"
+      },
+      {
+        "type": "ruby",
+        "base": "合",
+        "rt": "あ"
+      },
+      {
+        "type": "text",
+        "value": "いは、チームで うまく やるための だいじな ようそです。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "factor",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「げんいんや りゆうに なる もの・ようそ」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "key factor",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「いちばん だいじな ポイント」と いいかえられます。"
+      }
+    ]
+  },
+  {
+    "id": "e2-019",
+    "level": "2",
+    "pos": "adjective",
+    "kanji_grade_max": 2,
+    "question_en": "Because of the heavy snow, it was _____ to cancel the flight.",
+    "choices_en": [
+      "eager",
+      "inevitable",
+      "shallow",
+      "jealous"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "大雪",
+        "rt": "おおゆき"
+      },
+      {
+        "type": "text",
+        "value": "のため、ひこうきを とりやめるのは さけられない ことでした。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "inevitable",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「さけられない・しかたない」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "unavoidable",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " と ほぼ "
+      },
+      {
+        "type": "ruby",
+        "base": "同",
+        "rt": "おな"
+      },
+      {
+        "type": "text",
+        "value": "じ いみで いいかえられます。"
+      }
+    ]
+  },
+  {
+    "id": "e2-020",
+    "level": "2",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "Many farms _____ large amounts of water during hot summers.",
+    "choices_en": [
+      "forgive",
+      "imitate",
+      "consume",
+      "applaud"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "多",
+        "rt": "おお"
+      },
+      {
+        "type": "text",
+        "value": "くの のうじょうは、あつい "
+      },
+      {
+        "type": "ruby",
+        "base": "夏",
+        "rt": "なつ"
+      },
+      {
+        "type": "text",
+        "value": "に たくさんの "
+      },
+      {
+        "type": "ruby",
+        "base": "水",
+        "rt": "みず"
+      },
+      {
+        "type": "text",
+        "value": "を つかいます。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "consume",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「"
+      },
+      {
+        "type": "ruby",
+        "base": "水",
+        "rt": "みず"
+      },
+      {
+        "type": "text",
+        "value": "や "
+      },
+      {
+        "type": "ruby",
+        "base": "電",
+        "rt": "でん"
+      },
+      {
+        "type": "text",
+        "value": "き・たべものを つかう・しょうひする」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "use up",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " と いいかえる ことも できます。"
+      }
+    ]
+  },
+  {
+    "id": "e2-021",
+    "level": "2",
+    "pos": "adverb",
+    "kanji_grade_max": 2,
+    "question_en": "The product was expensive; _____, many customers still bought it.",
+    "choices_en": [
+      "instead",
+      "besides",
+      "therefore",
+      "however"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "その しょうひんは "
+      },
+      {
+        "type": "ruby",
+        "base": "高",
+        "rt": "たか"
+      },
+      {
+        "type": "text",
+        "value": "かったですが、それでも "
+      },
+      {
+        "type": "ruby",
+        "base": "多",
+        "rt": "おお"
+      },
+      {
+        "type": "text",
+        "value": "くの おきゃくさんが "
+      },
+      {
+        "type": "ruby",
+        "base": "買",
+        "rt": "か"
+      },
+      {
+        "type": "text",
+        "value": "いました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "however",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「しかし・けれど」と "
+      },
+      {
+        "type": "ruby",
+        "base": "前",
+        "rt": "まえ"
+      },
+      {
+        "type": "text",
+        "value": "の ぶんと はんたいの ことを つなぐ ことばです。"
+      },
+      {
+        "type": "text",
+        "value": "therefore",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": "（だから）とは いみが ぎゃくです。"
+      }
+    ]
+  },
+  {
+    "id": "e2-022",
+    "level": "2",
+    "pos": "conjunction",
+    "kanji_grade_max": 2,
+    "question_en": "She kept practicing every day _____ she could pass the exam.",
+    "choices_en": [
+      "so that",
+      "unless",
+      "although",
+      "whereas"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "かのじょは しけんに ごうかくできるように、"
+      },
+      {
+        "type": "ruby",
+        "base": "毎日",
+        "rt": "まいにち"
+      },
+      {
+        "type": "text",
+        "value": " れんしゅうを つづけました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "so that",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「〜する ために・〜できる ように」と もくてきを つなぐ せつぞくひょうげんです。"
+      },
+      {
+        "type": "text",
+        "value": "in order to",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " で いいかえられます。"
+      }
+    ]
+  },
+  {
+    "id": "e2-023",
+    "level": "2",
+    "pos": "noun",
+    "kanji_grade_max": 2,
+    "question_en": "The museum protects the ancient painting from _____ by sunlight.",
+    "choices_en": [
+      "harvest",
+      "damage",
+      "praise",
+      "salary"
+    ],
+    "answer_index": 1,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "はくぶつかんは、"
+      },
+      {
+        "type": "ruby",
+        "base": "古",
+        "rt": "ふる"
+      },
+      {
+        "type": "text",
+        "value": "い "
+      },
+      {
+        "type": "ruby",
+        "base": "絵",
+        "rt": "え"
+      },
+      {
+        "type": "text",
+        "value": "を たいようの "
+      },
+      {
+        "type": "ruby",
+        "base": "光",
+        "rt": "ひかり"
+      },
+      {
+        "type": "text",
+        "value": "の いたみから まもって います。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "damage",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「いたみ・きず・ひがい」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "harm",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " と よく にた いみで つかわれます。"
+      }
+    ]
+  },
+  {
+    "id": "e2-024",
+    "level": "2",
+    "pos": "verb",
+    "kanji_grade_max": 2,
+    "question_en": "The new law aims to _____ endangered animals in the mountains.",
+    "choices_en": [
+      "confuse",
+      "pretend",
+      "protect",
+      "delay"
+    ],
+    "answer_index": 2,
+    "translation_ja_segments": [
+      {
+        "type": "ruby",
+        "base": "新",
+        "rt": "あたら"
+      },
+      {
+        "type": "text",
+        "value": "しい ルールは、"
+      },
+      {
+        "type": "ruby",
+        "base": "山",
+        "rt": "やま"
+      },
+      {
+        "type": "text",
+        "value": "に すむ "
+      },
+      {
+        "type": "ruby",
+        "base": "少",
+        "rt": "すく"
+      },
+      {
+        "type": "text",
+        "value": "ない どうぶつを まもるための ものです。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "protect",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「あぶない ことから まもる」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "keep ... safe",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " と いいかえる ことが できます。"
+      }
+    ]
+  },
+  {
+    "id": "e2-025",
+    "level": "2",
+    "pos": "adjective",
+    "kanji_grade_max": 2,
+    "question_en": "Her report was so _____ that we could trust every number in it.",
+    "choices_en": [
+      "clumsy",
+      "fragile",
+      "jealous",
+      "accurate"
+    ],
+    "answer_index": 3,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "かのじょの レポートは とても "
+      },
+      {
+        "type": "ruby",
+        "base": "正",
+        "rt": "ただ"
+      },
+      {
+        "type": "text",
+        "value": "しかったので、その "
+      },
+      {
+        "type": "ruby",
+        "base": "中",
+        "rt": "なか"
+      },
+      {
+        "type": "text",
+        "value": "の "
+      },
+      {
+        "type": "ruby",
+        "base": "数字",
+        "rt": "すうじ"
+      },
+      {
+        "type": "text",
+        "value": "を すべて しんじることが できました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "accurate",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「まちがいが なく "
+      },
+      {
+        "type": "ruby",
+        "base": "正",
+        "rt": "ただ"
+      },
+      {
+        "type": "text",
+        "value": "しい・せいかくな」という いみです。"
+      },
+      {
+        "type": "text",
+        "value": "exact",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " や "
+      },
+      {
+        "type": "text",
+        "value": "correct",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " に ちかい いみです。"
+      }
+    ]
+  },
+  {
+    "id": "e2-026",
+    "level": "2",
+    "pos": "adverb",
+    "kanji_grade_max": 2,
+    "question_en": "The bus broke down; _____, we arrived thirty minutes late.",
+    "choices_en": [
+      "therefore",
+      "however",
+      "meanwhile",
+      "otherwise"
+    ],
+    "answer_index": 0,
+    "translation_ja_segments": [
+      {
+        "type": "text",
+        "value": "バスが こしょうしました。そのため、わたしたちは "
+      },
+      {
+        "type": "ruby",
+        "base": "三十分",
+        "rt": "さんじっぷん"
+      },
+      {
+        "type": "text",
+        "value": " おくれて つきました。"
+      }
+    ],
+    "explanation_segments": [
+      {
+        "type": "text",
+        "value": "therefore",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " は「そのため・だから」と けっかへ つなぐ ことばです。"
+      },
+      {
+        "type": "text",
+        "value": "as a result",
+        "lang": "en"
+      },
+      {
+        "type": "text",
+        "value": " で いいかえる ことが できます。"
+      }
+    ]
+  }
+]
