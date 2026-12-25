@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const DATA_URL = "./data/questions_sample.json";
+  const DATA_URL = "./data/questions.json";
   const STORAGE_KEYS = {
     settings: "eiken_quiz_v1_settings",
     wrongIds: "eiken_quiz_v1_wrong_ids",
@@ -221,28 +221,32 @@
 
     const useGrade1 = state.settings.kanjiGrade === 1;
     for (const seg of segments) {
-      if (!seg || typeof seg !== "object") continue;
+      try {
+        if (!seg || typeof seg !== "object") continue;
 
-      if (seg.type === "text") {
-        const value = typeof seg.value === "string" ? seg.value : "";
-        if (seg.lang === "en") {
-          const span = document.createElement("span");
-          span.className = "seg-en";
-          span.setAttribute("lang", "en");
-          span.textContent = value;
-          container.appendChild(span);
-        } else {
-          container.appendChild(document.createTextNode(value));
+        if (seg.type === "text") {
+          const value = typeof seg.value === "string" ? seg.value : "";
+          if (seg.lang === "en") {
+            const span = document.createElement("span");
+            span.className = "seg-en";
+            span.setAttribute("lang", "en");
+            span.textContent = value;
+            container.appendChild(span);
+          } else {
+            container.appendChild(document.createTextNode(value));
+          }
+        } else if (seg.type === "ruby") {
+          const base = typeof seg.base === "string" ? seg.base : "";
+          const rt = typeof seg.rt === "string" ? seg.rt : "";
+          // 小1モード時は、小1配当外の漢字を含む語をひらがな（rt）で表示する
+          if (useGrade1 && rt && !isAllowedInGrade1(base)) {
+            container.appendChild(document.createTextNode(rt));
+          } else {
+            container.appendChild(createRubyElement(base, rt, seg.lang));
+          }
         }
-      } else if (seg.type === "ruby") {
-        const base = typeof seg.base === "string" ? seg.base : "";
-        const rt = typeof seg.rt === "string" ? seg.rt : "";
-        // 小1モード時は、小1配当外の漢字を含む語をひらがな（rt）で表示する
-        if (useGrade1 && rt && !isAllowedInGrade1(base)) {
-          container.appendChild(document.createTextNode(rt));
-        } else {
-          container.appendChild(createRubyElement(base, rt, seg.lang));
-        }
+      } catch (_err) {
+        // 1セグメントの異常で「つぎへ」進行が止まらないようスキップ
       }
     }
   }
@@ -603,11 +607,19 @@
       el.feedbackTitle.textContent = `✕ ざんねん！ せいかいは「${correctWord}」`;
     }
 
-    renderSegments(el.translationOutput, question.translation_ja_segments);
-    renderSegments(el.explanationOutput, question.explanation_segments);
+    try {
+      renderSegments(el.translationOutput, question.translation_ja_segments);
+      renderSegments(el.explanationOutput, question.explanation_segments);
+    } catch (_err) {
+      // 描画失敗時でもフィードバックと「つぎへ」を表示して進行を維持
+    }
 
     el.feedbackPanel.classList.remove("hidden");
-    el.nextBtn.focus({ preventScroll: false });
+    try {
+      el.nextBtn.focus({ preventScroll: false });
+    } catch (_err) {
+      // フォーカスオプション非対応環境向けフォールバック
+    }
   }
 
   function handleNext() {
@@ -659,7 +671,7 @@
     } else if (rate >= 70) {
       el.resultMessage.textContent = "とても よく できました。まちがえた もんだいを ふくしゅうしよう！";
     } else {
-      el.resultMessage.textContent = "なんども やって おぼえよう！ まず は 1つずつ ふくしゅうしよう。";
+      el.resultMessage.textContent = "なんども やって おぼえよう！ まずは 1つずつ ふくしゅうしよう。";
     }
 
     el.wrongList.textContent = "";
@@ -823,12 +835,27 @@
         throw new Error("Empty question list");
       }
 
-      state.allQuestions = data;
+      const validQuestions = data.filter(
+        (q) =>
+          q &&
+          typeof q === "object" &&
+          typeof q.id === "string" &&
+          typeof q.level === "string" &&
+          typeof q.question_en === "string" &&
+          Array.isArray(q.choices_en) &&
+          q.choices_en.length === 4 &&
+          Number.isInteger(q.answer_index) &&
+          q.answer_index >= 0 &&
+          q.answer_index <= 3
+      );
+      if (validQuestions.length === 0) {
+        throw new Error("No valid questions");
+      }
+
+      state.allQuestions = validQuestions;
       state.questionsById = new Map();
-      for (const q of data) {
-        if (q && typeof q.id === "string") {
-          state.questionsById.set(q.id, q);
-        }
+      for (const q of validQuestions) {
+        state.questionsById.set(q.id, q);
       }
       clearErrorBanner();
       renderStartScreen();
@@ -836,7 +863,7 @@
       el.poolNote.textContent = "もんだいデータを よみこめませんでした。";
       el.startBtn.disabled = true;
       showErrorBanner(
-        "もんだいデータ（data/questions_sample.json）を よみこめませんでした。" +
+        "もんだいデータ（data/questions.json）を よみこめませんでした。" +
           " ローカルサーバーを たてて、http:// で ひらいてください。"
       );
     }
