@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>やさしい 英検ミニクイズ</title>
-  <link rel="stylesheet" href="./styles.css?v=2">
+  <link rel="stylesheet" href="./styles.css?v=3">
 </head>
 <body class="kanji-g2 ruby-on">
   <div class="app-shell">
@@ -45,6 +45,30 @@
             むずかしい <ruby><rb>漢字</rb><rt>かんじ</rt></ruby>を つかわない、
             やさしい <ruby><rb>訳</rb><rt>やく</rt></ruby>と かいせつで れんしゅうしよう。
           </p>
+        </div>
+
+        <div id="license-banner" class="license-banner" aria-live="polite">
+          <div id="license-locked-view" class="license-view">
+            <p class="license-text">
+              <ruby><rb>無料体験</rb><rt>むりょうたいけん</rt></ruby>
+              <span id="license-free-count">30</span><ruby><rb>問</rb><rt>もん</rt></ruby> /
+              <ruby><rb>全</rb><rt>ぜん</rt></ruby><span id="license-total-count">100</span><ruby><rb>問</rb><rt>もん</rt></ruby>
+              （ロックちゅう <span id="license-locked-count">70</span><ruby><rb>問</rb><rt>もん</rt></ruby>）
+            </p>
+            <button type="button" id="open-unlock-btn" class="unlock-cta-btn">
+              <ruby><rb>全</rb><rt>ぜん</rt></ruby><span id="unlock-btn-total">100</span><ruby><rb>問</rb><rt>もん</rt></ruby>を<ruby><rb>解放</rb><rt>かいほう</rt></ruby>する
+            </button>
+          </div>
+          <div id="license-unlocked-view" class="license-view license-view-unlocked hidden">
+            <span class="badge badge-unlocked">
+              <ruby><rb>全</rb><rt>ぜん</rt></ruby><span id="unlocked-badge-total">100</span><ruby><rb>問</rb><rt>もん</rt></ruby>
+              <ruby><rb>解放済</rb><rt>かいほうず</rt></ruby>み
+            </span>
+            <!-- TODO: 本番前に削除/非表示 -->
+            <button type="button" id="inline-reset-license-btn" class="dev-link-btn">
+              <ruby><rb>解放</rb><rt>かいほう</rt></ruby>リセット（<ruby><rb>開発確認用</rb><rt>かいはつかくにんよう</rt></ruby>）
+            </button>
+          </div>
         </div>
 
         <form id="start-form" class="settings-form">
@@ -227,6 +251,47 @@
     </footer>
   </div>
 
-  <script src="./app.js?v=2" defer></script>
+  <!-- 買い切り解放モーダル -->
+  <div id="unlock-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="unlock-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="unlock-modal-title" class="modal-title">
+          <ruby><rb>全</rb><rt>ぜん</rt></ruby><span id="modal-total-count">100</span><ruby><rb>問</rb><rt>もん</rt></ruby>を<ruby><rb>解放</rb><rt>かいほう</rt></ruby>する
+        </h2>
+        <button type="button" id="unlock-modal-close" class="modal-close-btn" aria-label="とじる">
+          ×
+        </button>
+      </div>
+
+      <p id="unlock-modal-desc" class="modal-desc">
+        <ruby><rb>無料体験</rb><rt>むりょうたいけん</rt></ruby>は <ruby><rb>各級</rb><rt>かくきゅう</rt></ruby>10<ruby><rb>問</rb><rt>もん</rt></ruby>（<ruby><rb>計</rb><rt>けい</rt></ruby>30<ruby><rb>問</rb><rt>もん</rt></ruby>）です。
+        1かいのおはらいで <ruby><rb>全</rb><rt>ぜん</rt></ruby>100<ruby><rb>問</rb><rt>もん</rt></ruby>が ずっと つかえます。
+      </p>
+
+      <p id="unlock-modal-status" class="helper-text modal-status" aria-live="polite"></p>
+
+      <div class="modal-actions">
+        <button type="button" id="checkout-link-btn" class="primary-btn">
+          <ruby><rb>購入</rb><rt>こうにゅう</rt></ruby>リンク（Stripeなど・あとでさしかえ）
+        </button>
+
+        <!-- TODO: 本番前に削除/非表示 -->
+        <button type="button" id="demo-unlock-btn" class="secondary-btn">
+          <ruby><rb>動作確認用</rb><rt>どうさかくにんよう</rt></ruby>の かり<ruby><rb>解放</rb><rt>かいほう</rt></ruby>（demo）
+        </button>
+
+        <!-- TODO: 本番前に削除/非表示 -->
+        <button type="button" id="reset-license-btn" class="danger-outline-btn">
+          <ruby><rb>解放</rb><rt>かいほう</rt></ruby>リセット（<ruby><rb>開発確認用</rb><rt>かいはつかくにんよう</rt></ruby>）
+        </button>
+
+        <button type="button" id="unlock-modal-later" class="text-btn">
+          とじる
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js?v=3" defer></script>
 </body>
 </html>

@@ -2,6 +2,11 @@
   "use strict";
 
   const DATA_URL = "./data/questions.json";
+  const FREE_PER_LEVEL = 10;
+  const LICENSE_STORAGE_KEY = "eiken_quiz_license_v1";
+  const ALLOWED_LICENSE_SOURCES = new Set(["stripe_checkout", "unlock_code", "demo"]);
+  // TODO: 本番決済URL（Stripe Payment Link 等）に差し替える
+  const CHECKOUT_URL = "";
   const STORAGE_KEYS = {
     settings: "eiken_quiz_v1_settings",
     wrongIds: "eiken_quiz_v1_wrong_ids",
@@ -38,6 +43,12 @@
     allQuestions: [],
     questionsById: new Map(),
     settings: { ...DEFAULT_SETTINGS },
+    license: {
+      unlocked: false,
+      plan: null,
+      unlocked_at: null,
+      source: null,
+    },
     wrongIds: [],
     history: [],
     session: {
@@ -93,6 +104,24 @@
     noWrongMessage: document.getElementById("no-wrong-message"),
     retryWrongBtn: document.getElementById("retry-wrong-btn"),
     backTopBtn: document.getElementById("back-top-btn"),
+    licenseLockedView: document.getElementById("license-locked-view"),
+    licenseUnlockedView: document.getElementById("license-unlocked-view"),
+    licenseFreeCount: document.getElementById("license-free-count"),
+    licenseTotalCount: document.getElementById("license-total-count"),
+    licenseLockedCount: document.getElementById("license-locked-count"),
+    unlockBtnTotal: document.getElementById("unlock-btn-total"),
+    unlockedBadgeTotal: document.getElementById("unlocked-badge-total"),
+    openUnlockBtn: document.getElementById("open-unlock-btn"),
+    inlineResetLicenseBtn: document.getElementById("inline-reset-license-btn"),
+    unlockModal: document.getElementById("unlock-modal"),
+    unlockModalClose: document.getElementById("unlock-modal-close"),
+    unlockModalLater: document.getElementById("unlock-modal-later"),
+    modalTotalCount: document.getElementById("modal-total-count"),
+    unlockModalDesc: document.getElementById("unlock-modal-desc"),
+    unlockModalStatus: document.getElementById("unlock-modal-status"),
+    checkoutLinkBtn: document.getElementById("checkout-link-btn"),
+    demoUnlockBtn: document.getElementById("demo-unlock-btn"),
+    resetLicenseBtn: document.getElementById("reset-license-btn"),
   };
 
   // 静的UIのルビ要素で「小1モード時にひらがなへ切り替える」ための元テキスト保持
@@ -161,6 +190,82 @@
       state.history = savedHistory
         .filter((item) => item && typeof item === "object")
         .slice(0, MAX_HISTORY_ITEMS);
+    }
+
+    state.license = loadLicense();
+  }
+
+  // -------- ライセンス管理（無料体験 / 買い切り解放） --------
+  function createLockedLicense() {
+    return {
+      unlocked: false,
+      plan: null,
+      unlocked_at: null,
+      source: null,
+    };
+  }
+
+  function loadLicense() {
+    const raw = readStorage(LICENSE_STORAGE_KEY, null);
+    if (!raw || typeof raw !== "object") {
+      return createLockedLicense();
+    }
+    if (
+      raw.unlocked === true &&
+      raw.plan === "lifetime" &&
+      typeof raw.unlocked_at === "string" &&
+      ALLOWED_LICENSE_SOURCES.has(raw.source)
+    ) {
+      return {
+        unlocked: true,
+        plan: "lifetime",
+        unlocked_at: raw.unlocked_at,
+        source: raw.source,
+      };
+    }
+    return createLockedLicense();
+  }
+
+  function saveLicense(license) {
+    writeStorage(LICENSE_STORAGE_KEY, license);
+  }
+
+  function isUnlocked() {
+    return Boolean(state.license && state.license.unlocked === true);
+  }
+
+  function unlockLicense(source) {
+    const safeSource = ALLOWED_LICENSE_SOURCES.has(source) ? source : "demo";
+    state.license = {
+      unlocked: true,
+      plan: "lifetime",
+      unlocked_at: new Date().toISOString(),
+      source: safeSource,
+    };
+    saveLicense(state.license);
+  }
+
+  // TODO: 本番前に削除/非表示（開発確認用リセット）
+  function resetLicense() {
+    state.license = createLockedLicense();
+    try {
+      window.localStorage.removeItem(LICENSE_STORAGE_KEY);
+    } catch (_err) {
+      // LocalStorage 制限時はメモリ上の状態のみ更新して継続
+    }
+  }
+
+  function handleUrlUnlockParam() {
+    try {
+      const url = new URL(window.location.href);
+      if (url.searchParams.get("unlocked") === "1") {
+        unlockLicense("stripe_checkout");
+        url.searchParams.delete("unlocked");
+        const nextUrl = `${url.pathname}${url.search}${url.hash}`;
+        window.history.replaceState({}, "", nextUrl);
+      }
+    } catch (_err) {
+      // URL API / history 非対応環境でも進行を止めない
     }
   }
 
@@ -381,25 +486,90 @@
     }
   }
 
-  function getFilteredQuestions() {
-    if (state.settings.level === "all") {
+  function getAccessibleQuestions() {
+    if (isUnlocked()) {
       return state.allQuestions.slice();
     }
-    return state.allQuestions.filter((q) => q.level === state.settings.level);
+    const counts = { "3": 0, pre2: 0, "2": 0 };
+    const result = [];
+    for (const q of state.allQuestions) {
+      if (Object.prototype.hasOwnProperty.call(counts, q.level)) {
+        if (counts[q.level] < FREE_PER_LEVEL) {
+          counts[q.level] += 1;
+          result.push(q);
+        }
+      }
+    }
+    return result;
+  }
+
+  function getFilteredQuestions() {
+    const accessible = getAccessibleQuestions();
+    if (state.settings.level === "all") {
+      return accessible;
+    }
+    return accessible.filter((q) => q.level === state.settings.level);
   }
 
   function getSavedWrongQuestions() {
+    const accessibleIds = new Set(getAccessibleQuestions().map((q) => q.id));
     const list = [];
     for (const id of state.wrongIds) {
+      if (!accessibleIds.has(id)) continue;
       const q = state.questionsById.get(id);
       if (q) list.push(q);
     }
     return list;
   }
 
+  function renderLicenseUI() {
+    const total = state.allQuestions.length;
+    const freeCount = (() => {
+      if (total === 0) return FREE_PER_LEVEL * 3;
+      const counts = { "3": 0, pre2: 0, "2": 0 };
+      let n = 0;
+      for (const q of state.allQuestions) {
+        if (Object.prototype.hasOwnProperty.call(counts, q.level) && counts[q.level] < FREE_PER_LEVEL) {
+          counts[q.level] += 1;
+          n += 1;
+        }
+      }
+      return n;
+    })();
+    const displayTotal = total > 0 ? total : 100;
+    const lockedCount = Math.max(0, displayTotal - freeCount);
+
+    el.licenseFreeCount.textContent = String(freeCount);
+    el.licenseTotalCount.textContent = String(displayTotal);
+    el.licenseLockedCount.textContent = String(lockedCount);
+    el.unlockBtnTotal.textContent = String(displayTotal);
+    el.unlockedBadgeTotal.textContent = String(displayTotal);
+    el.modalTotalCount.textContent = String(displayTotal);
+
+    const unlocked = isUnlocked();
+    el.licenseLockedView.classList.toggle("hidden", unlocked);
+    el.licenseUnlockedView.classList.toggle("hidden", !unlocked);
+  }
+
+  function openUnlockModal(reason) {
+    el.unlockModalStatus.textContent = "";
+    if (isUnlocked()) {
+      el.unlockModalStatus.textContent = "ぜんもんだい が かいほうずみ です。";
+    } else if (reason === "limit") {
+      el.unlockModalStatus.textContent = "むりょうたいけん を ときおわりました！";
+    }
+    el.unlockModal.classList.remove("hidden");
+    el.unlockModalClose.focus({ preventScroll: true });
+  }
+
+  function closeUnlockModal() {
+    el.unlockModal.classList.add("hidden");
+  }
+
   // -------- スタート画面 --------
   function renderStartScreen() {
     applyStaticKanjiAndRuby();
+    renderLicenseUI();
 
     document.querySelectorAll("[data-level]").forEach((btn) => {
       btn.setAttribute("aria-pressed", String(btn.dataset.level === state.settings.level));
@@ -426,10 +596,12 @@
       el.poolNote.textContent = "えらんだ きゅうの もんだいが ありません。";
       el.startBtn.disabled = true;
     } else if (pool.length < state.settings.count) {
-      el.poolNote.textContent = `いまの もんだいは ${pool.length}もん なので、ぜんぶ（${pool.length}もん）だします。`;
+      const prefix = isUnlocked() ? "いまの もんだいは" : "むりょうたいけんの もんだいは";
+      el.poolNote.textContent = `${prefix} ${pool.length}もん なので、ぜんぶ（${pool.length}もん）だします。`;
       el.startBtn.disabled = false;
     } else {
-      el.poolNote.textContent = `${pool.length}もんの なかから ${state.settings.count}もん だします。`;
+      const prefix = isUnlocked() ? "" : "むりょうたいけん ";
+      el.poolNote.textContent = `${prefix}${pool.length}もんの なかから ${state.settings.count}もん だします。`;
       el.startBtn.disabled = false;
     }
 
@@ -656,6 +828,11 @@
     saveHistory();
 
     showResultScreen();
+
+    // 無料体験の通常クイズを解き終えた直後に解放モーダルを表示する
+    if (!isUnlocked() && state.session.mode === "normal") {
+      openUnlockModal("limit");
+    }
   }
 
   function showResultScreen() {
@@ -821,6 +998,48 @@
       renderStartScreen();
       showScreen("start");
     });
+
+    el.openUnlockBtn.addEventListener("click", () => {
+      openUnlockModal("manual");
+    });
+
+    el.unlockModalClose.addEventListener("click", closeUnlockModal);
+    el.unlockModalLater.addEventListener("click", closeUnlockModal);
+    el.unlockModal.addEventListener("click", (event) => {
+      if (event.target === el.unlockModal) {
+        closeUnlockModal();
+      }
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !el.unlockModal.classList.contains("hidden")) {
+        closeUnlockModal();
+      }
+    });
+
+    el.checkoutLinkBtn.addEventListener("click", () => {
+      if (CHECKOUT_URL) {
+        window.location.href = CHECKOUT_URL;
+      } else {
+        el.unlockModalStatus.textContent =
+          "けっさいページは じゅんびちゅう です。どうさかくにんには したの かりかいほうを つかってください。";
+      }
+    });
+
+    // TODO: 本番前に削除/非表示（動作確認用の仮解放）
+    el.demoUnlockBtn.addEventListener("click", () => {
+      unlockLicense("demo");
+      renderStartScreen();
+      el.unlockModalStatus.textContent = "かりかいほう（demo）しました！ ぜんぶの もんだいが あそべます。";
+    });
+
+    // TODO: 本番前に削除/非表示（開発確認用の解放リセット）
+    const handleResetLicense = () => {
+      resetLicense();
+      renderStartScreen();
+      el.unlockModalStatus.textContent = "かいほうを リセット しました（むりょうたいけん 30もん）。";
+    };
+    el.resetLicenseBtn.addEventListener("click", handleResetLicense);
+    el.inlineResetLicenseBtn.addEventListener("click", handleResetLicense);
   }
 
   // -------- データ読み込み & 初期化 --------
@@ -871,6 +1090,7 @@
 
   function init() {
     loadPersistedState();
+    handleUrlUnlockParam();
     bindEvents();
     renderStartScreen();
     showScreen("start");
